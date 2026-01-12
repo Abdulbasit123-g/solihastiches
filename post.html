@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post - SOLIHA STITCHES</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .post-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .post-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .post-meta {
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .post-title {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            color: var(--primary-deep);
+            line-height: 1.2;
+            margin-bottom: 2rem;
+        }
+
+        .post-featured-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 3rem;
+        }
+
+        .post-content {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #444;
+        }
+
+        .post-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .post-content h2 {
+            font-family: var(--font-display);
+            color: var(--primary-deep);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--accent-gold);
+            text-decoration: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar" style="background: white; position: sticky; top: 0; z-index: 100;">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration:none; color:inherit;">
+                        <h1>SOLIHA STITCHES</h1>
+                    </a>
+                </div>
+                <div class="nav-links" style="display: flex; gap: 1.5rem; align-items: center;">
+                    <a href="journal.html" style="text-decoration: none; color: var(--text-primary);">Back to
+                        Journal</a>
+                    <a href="admin-login.html"
+                        style="color: var(--accent-gold); font-weight: 700; text-decoration: none;">Admin Access</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="post-container">
+        <a href="journal.html" class="back-link">← All Stories</a>
+
+        <div id="post-view">
+            <div class="loader-gallery">Loading Story...</div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>SOLIHA STITCHES</h3>
+                    <p>Crafting modest fashion with faith, love, and excellence since 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                            <li><a href="services.html">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/soliatstitches" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/Olamcashy" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.tiktok.com/@soliatstitches" target="_blank">TikTok</a></li>
+                            <li><a href="https://wa.me/2349045308990" target="_blank">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
+                        <a href="admin-login.html"
+                            style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
+                            Access</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SOLIHA STITCHES. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const slug = urlParams.get('slug');
+
+        if (!slug) window.location.href = 'journal.html';
+
+        async function fetchPost() {
+            try {
+                const res = await fetch(`/api/blog/${slug}`);
+                const data = await res.json();
+
+                if (data.success) {
+                    renderPost(data.data);
+                } else {
+                    document.getElementById('post-view').innerHTML = '<h2>Story not found</h2>';
+                }
+            } catch (e) {
+                console.error(e);
+            }
+        }
+
+        function renderPost(post) {
+            document.title = `${post.title} - SOLIHA STITCHES`;
+
+            // Basic formatting for content (replace newlines with <p>)
+            const formattedContent = post.content.split('\n').map(p => p.trim() ? `<p>${p}</p>` : '').join('');
+
+            document.getElementById('post-view').innerHTML = `
+                <header class="post-header">
+                    <div class="post-meta">${new Date(post.publishedAt).toLocaleDateString()} • By ${post.author.name}</div>
+                    <h1 class="post-title">${post.title}</h1>
+                </header>
+                
+                <img src="${post.coverImage || 'assets/blog-default.jpg'}" alt="${post.title}" class="post-featured-image">
+                
+                <div class="post-content">
+                    ${formattedContent}
+                </div>
+            `;
+        }
+
+        fetchPost();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+# Environment
+.env
+.DS_Store
+Thumbs.db
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Workspace
+.vscode/
+.idea/
+.gemini/
+.agent/
+antigravity/
+
+# Distribution
+dist/
+build/
+node_modules/

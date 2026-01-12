@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://solihastitches.com/sitemap.xml

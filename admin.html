@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - SOLIHA STITCHES</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css"> <!-- Reusing main styles for consistency -->
+    <style>
+        :root {
+            --admin-bg: #f8fafc;
+            --admin-sidebar: #1e293b;
+            --admin-card: #ffffff;
+        }
+
+        body {
+            background-color: var(--admin-bg);
+            color: #334155;
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            background: var(--admin-sidebar);
+            color: white;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            position: fixed;
+            height: 100%;
+        }
+
+        .sidebar-logo {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            color: var(--accent-gold);
+        }
+
+        .nav-item {
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #94a3b8;
+        }
+
+        .nav-item:hover,
+        .nav-item.active {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .logout-link {
+            margin-top: auto;
+            color: #ef4444;
+        }
+
+        /* Main Content */
+        .main-content {
+            margin-left: 260px;
+            flex: 1;
+            padding: 2rem;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .stat-card {
+            background: var(--admin-card);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            border-left: 4px solid var(--accent-gold);
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-top: 0.5rem;
+        }
+
+        /* Table */
+        .table-container {
+            background: var(--admin-card);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            text-align: left;
+            padding: 1rem;
+            color: #64748b;
+            font-weight: 600;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid #e2e8f0;
+            vertical-align: middle;
+        }
+
+        .status-badge {
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        .status-pending {
+            background: #fff7ed;
+            color: #c2410c;
+        }
+
+        .status-paid {
+            background: #dcfce7;
+            color: #15803d;
+        }
+
+        .status-shipped {
+            background: #f3e8ff;
+            color: #7e22ce;
+        }
+
+        .status-delivered {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .action-btn {
+            background: none;
+            border: 1px solid #e2e8f0;
+            padding: 0.4rem 0.8rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            transition: all 0.2s;
+        }
+
+        .action-btn:hover {
+            background: #f1f5f9;
+        }
+
+        .btn-confirm {
+            background: #22c55e;
+            color: white;
+            border: none;
+        }
+
+        .btn-confirm:hover {
+            background: #16a34a;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="sidebar">
+        <div class="sidebar-logo">SOLIHA ADMIN</div>
+        <div class="nav-item active" onclick="loadSection('dashboard')">📊 Dashboard</div>
+        <div class="nav-item" onclick="loadSection('orders')">🛍️ Orders</div>
+        <div class="nav-item" onclick="loadSection('products')">👗 Products</div>
+        <div class="nav-item" onclick="loadSection('blog')">✍️ Journal</div>
+        <div class="nav-item logout-link" onclick="logout()">🚪 Logout</div>
+    </div>
+
+    <div class="main-content">
+        <div class="header">
+            <h2 id="page-title">Dashboard Overview</h2>
+            <div id="admin-user" style="font-weight: 500;">Admin</div>
+        </div>
+
+        <!-- Dashboard View -->
+        <div id="view-dashboard" class="admin-view">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Total Revenue</div>
+                    <div class="stat-value" id="stat-revenue">₦0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Total Orders</div>
+                    <div class="stat-value" id="stat-orders">0</div>
+                </div>
+                <div class="stat-card" style="border-left-color: #f59e0b;">
+                    <div class="stat-label">Pending Orders</div>
+                    <div class="stat-value" id="stat-pending">0</div>
+                </div>
+                <div class="stat-card" style="border-left-color: #22c55e;">
+                    <div class="stat-label">Completed Orders</div>
+                    <div class="stat-value" id="stat-completed">0</div>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <h3 style="margin-bottom: 1.5rem;">Recent Orders</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Amount</th>
+                            <th>Payment</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-table-body">
+                        <tr>
+                            <td colspan="6" style="text-align:center;">Loading...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Products View -->
+        <div id="view-products" class="admin-view" style="display: none;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem;">
+                <div style="display: flex; gap: 1rem;">
+                    <input type="text" id="product-search" placeholder="Search products..." onkeyup="searchProducts()"
+                        style="padding: 0.6rem; border: 1px solid #ddd; border-radius: 6px; width: 250px;">
+                    <select id="category-filter" onchange="filterProducts()"
+                        style="padding: 0.6rem; border: 1px solid #ddd; border-radius: 6px;">
+                        <option value="">All Categories</option>
+                        <option value="abaya">Abayas</option>
+                        <option value="hijab">Hijabs</option>
+                        <option value="dress">Dresses</option>
+                        <option value="set">Sets</option>
+                    </select>
+                </div>
+                <button onclick="showAddProductModal()" class="action-btn"
+                    style="background: #22c55e; color: white; border: none; font-weight: 600;">+ Add Product</button>
+            </div>
+
+            <div id="products-list"
+                style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem;">
+                <!-- Product Cards will load here -->
+            </div>
+        </div>
+
+        <!-- Product Modal -->
+        <div id="product-modal" class="modal"
+            style="display: none; position: fixed; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.5); z-index: 1000; overflow-y: auto;">
+            <div
+                style="background: white; margin: 3rem auto; padding: 2rem; width: 90%; max-width: 600px; border-radius: 12px; position: relative;">
+                <button onclick="closeProductModal()"
+                    style="position: absolute; right: 20px; top: 20px; background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button>
+                <h3 id="modal-title" style="margin-bottom: 1.5rem;">Add New Product</h3>
+
+                <form id="product-form" onsubmit="saveProduct(event)">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Product Name</label>
+                            <input type="text" id="product-name" required
+                                style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Price (₦)</label>
+                            <input type="number" id="product-price" required
+                                style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Category</label>
+                        <select id="product-category" required
+                            style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                            <option value="abaya">Abaya</option>
+                            <option value="hijab">Hijab</option>
+                            <option value="dress">Dress</option>
+                            <option value="set">Co-ord Set</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Description</label>
+                        <textarea id="product-description" rows="3" required
+                            style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;"></textarea>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Stock
+                                Quantity</label>
+                            <input type="number" id="product-stock" required
+                                style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Images</label>
+                            <input type="file" id="product-images" multiple accept="image/*"
+                                onchange="previewImages(event)" style="width: 100%; padding: 0.5rem;">
+                        </div>
+                    </div>
+
+                    <div id="image-preview-container"
+                        style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 1rem;"></div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Sizes (comma
+                                separated)</label>
+                            <input type="text" id="product-sizes" placeholder="S, M, L, XL"
+                                style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                        </div>
+                        <div>
+                            <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Colors (comma
+                                separated)</label>
+                            <input type="text" id="product-colors" placeholder="Black, Red"
+                                style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Tags (comma
+                            separated)</label>
+                        <input type="text" id="product-tags" placeholder="elegant, summer, new"
+                            style="width: 100%; padding: 0.7rem; border: 1px solid #ddd; border-radius: 6px;">
+                    </div>
+
+                    <div style="margin-bottom: 1.5rem; display: flex; gap: 20px;">
+                        <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                            <input type="checkbox" id="product-featured" style="width: 18px; height: 18px;"> Featured
+                        </label>
+                        <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                            <input type="checkbox" id="product-instock" checked style="width: 18px; height: 18px;"> In
+                            Stock
+                        </label>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                        <button type="button" onclick="closeProductModal()" class="action-btn"
+                            style="padding: 0.8rem 1.5rem;">Cancel</button>
+                        <button type="submit" class="action-btn"
+                            style="background: #22c55e; color: white; border: none; padding: 0.8rem 1.5rem;">Save
+                            Product</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Blog View -->
+        <div id="view-blog" class="admin-view" style="display: none;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem;">
+                <h3>Journal Entries</h3>
+                <button onclick="showCreatePost()" class="action-btn"
+                    style="background: #22c55e; color: white; border: none; font-weight: 600;">+ New Post</button>
+            </div>
+
+            <!-- Create Post Form -->
+            <div id="create-post-form"
+                style="background: white; padding: 2rem; border-radius: 12px; margin-bottom: 2rem; display: none; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                <h4 style="margin-bottom: 1.5rem; color: var(--accent-gold);">Write New Story</h4>
+                <form onsubmit="submitPost(event)">
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Title</label>
+                        <input type="text" id="post-title" required
+                            style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;">
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Excerpt (Short
+                            Summary)</label>
+                        <textarea id="post-excerpt" rows="2"
+                            style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px;"></textarea>
+                    </div>
+                    <div style="margin-bottom: 1rem;">
+                        <label style="display: block; margin-bottom: 0.5rem; font-weight: 500;">Content</label>
+                        <textarea id="post-content" required rows="10"
+                            style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 8px; font-family: inherit;"></textarea>
+                    </div>
+                    <div style="margin-bottom: 1.5rem;">
+                        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                            <input type="checkbox" id="post-publish" checked style="width: 18px; height: 18px;"> Publish
+                            Immediately
+                        </label>
+                    </div>
+                    <div style="display: flex; gap: 1rem;">
+                        <button type="submit" class="action-btn"
+                            style="background: #22c55e; color: white; border: none; padding: 0.8rem 1.5rem;">Publish
+                            Story</button>
+                        <button type="button" onclick="hideCreatePost()" class="action-btn"
+                            style="padding: 0.8rem 1.5rem;">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Status</th>
+                            <th>Published</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="blog-table-body">
+                        <!-- Blog posts will load here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>

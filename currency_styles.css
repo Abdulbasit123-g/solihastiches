@@ -1,0 +1,16 @@
+.currency-select {
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    color: var(--text-primary);
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    font-family: var(--font-body);
+    outline: none;
+    margin-right: 0.5rem;
+}
+
+.currency-select:focus {
+    border-color: var(--accent-gold);
+}

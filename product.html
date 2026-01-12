@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - SOLIHA STITCHES</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>SOLIHA STITCHES</h1>
+                    <p class="tagline">Modest. Elegant. Faith-Inspired.</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="admin-login.html" style="color: var(--accent-gold); font-weight: 700;">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div style="height: 100px;"></div>
+
+    <div class="container" style="padding: 4rem 0;">
+        <div id="product-details-container" class="product-details-grid"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+            <!-- Dynamic Content -->
+            <div class="loading-state" style="grid-column: 1/-1; text-align: center; padding: 4rem;">
+                Loading Product...
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>SOLIHA STITCHES</h3>
+                    <p>Crafting modest fashion with faith, love, and excellence since 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                            <li><a href="services.html">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/soliatstitches" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/Olamcashy" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.tiktok.com/@soliatstitches" target="_blank">TikTok</a></li>
+                            <li><a href="https://wa.me/2349045308990" target="_blank">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
+                        <a href="admin-login.html"
+                            style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
+                            Access</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SOLIHA STITCHES. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const params = new URLSearchParams(window.location.search);
+            const id = params.get('id');
+            const container = document.getElementById('product-details-container');
+
+            if (!id) {
+                container.innerHTML = '<p>Product not found.</p>';
+                return;
+            }
+
+            try {
+                // Determine API URL
+                const baseUrl = (window.location.hostname === 'localhost' || window.location.protocol === 'file:')
+                    ? 'http://localhost:3000/api'
+                    : '/api';
+
+                const res = await fetch(`${baseUrl}/products/${id}`);
+                const json = await res.json();
+
+                if (!json.success) {
+                    container.innerHTML = '<p>Product not found.</p>';
+                    return;
+                }
+
+                const product = json.data;
+                const mainImage = product.images[0] || 'assets/placeholder.png';
+
+                container.innerHTML = `
+                    <div class="product-gallery">
+                        <img src="${mainImage}" alt="${product.name}" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
+                        <div class="thumbnails" style="display: flex; gap: 10px; margin-top: 1rem;">
+                            ${product.images.map(img => `<img src="${img}" style="width: 60px; height: 60px; object-fit: cover; border-radius: 4px; cursor: pointer;">`).join('')}
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="badge" style="background: var(--accent-gold); color: #fff; padding: 4px 8px; border-radius: 4px; font-size: 0.8rem;">${product.category}</span>
+                        <h1 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; margin: 1rem 0;">${product.name}</h1>
+                        <p class="price" style="font-size: 1.5rem; font-weight: 600; color: var(--accent-gold);">₦${product.price.toLocaleString()}</p>
+                        <p class="description" style="margin: 1.5rem 0; line-height: 1.6; color: #555;">${product.description}</p>
+                        
+                        <div class="meta-options" style="margin-bottom: 2rem;">
+                            ${product.sizes.length ? `<p><strong>Sizes:</strong> ${product.sizes.join(', ')}</p>` : ''}
+                            ${product.colors.length ? `<p><strong>Colors:</strong> ${product.colors.join(', ')}</p>` : ''}
+                        </div>
+
+                        <a href="https://wa.me/2349045308990?text=Assalamu%20Alaikum!%20I%20am%20interested%20in%20${encodeURIComponent(product.name)}%20(₦${product.price})" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; display: block;">Order on WhatsApp</a>
+                    </div>
+                `;
+
+            } catch (err) {
+                console.error(err);
+                container.innerHTML = '<p>Error loading product.</p>';
+            }
+        });
+    </script>
+</body>
+
+</html>

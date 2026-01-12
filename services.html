@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - SOLIHA STITCHES | Complete Tailoring Services</title>
+    <meta name="description"
+        content="Explore our premium modest tailoring services at SOLIHA STITCHES. From bespoke abayas to custom uniforms, we bring elegance to every stitch.">
+
+    <!-- Social Meta Tags -->
+    <meta property="og:title" content="Our Services | SOLIHA STITCHES">
+    <meta property="og:description"
+        content="Our services range from custom tailoring to bulk orders, all crafted with care and modesty.">
+    <meta property="og:image" content="assets/logo.png">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="shortcut icon" href="assets/logo-icon.svg">
+    <meta property="og:url" content="https://solihastitches.com/services.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Page Loader -->
+
+
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>SOLIHA STITCHES</h1>
+                    <p class="tagline">Modest. Elegant. Faith-Inspired.</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-t="home">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="#services" class="active" data-t="services">Services</a></li>
+                    <li><a href="index.html#about" data-t="about">About</a></li>
+                    <li><a href="index.html#gallery" data-t="gallery">Gallery</a></li>
+                    <li><a href="index.html#contact" data-t="contact">Contact</a></li>
+                    <li><a href="admin-login.html" style="color: var(--accent-gold); font-weight: 700;">Admin</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <div class="lang-switcher">
+                        <select id="currency-select" class="currency-select"
+                            onchange="currencyManager.setCurrency(this.value)">
+                            <option value="NGN">₦ NGN</option>
+                            <option value="USD">$ USD</option>
+                            <option value="GBP">£ GBP</option>
+                        </select>
+                        <span class="lang-divider">|</span>
+                        <button class="lang-btn active" data-lang="en">EN</button>
+                        <span class="lang-divider">|</span>
+                        <button class="lang-btn" data-lang="ar">AR</button>
+                    </div>
+                </div>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div style="height: 80px;"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 50vh;">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-subtitle">Our Expertise</span>
+                    <h2 class="hero-title">Tailoring Solutions</h2>
+                    <p class="hero-description">From bespoke Islamic attire to contemporary fashion - we tailor
+                        perfection for
+                        every occasion with faith-inspired excellence.</p>
+                </div>
+                <div class="hero-decoration">
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                    <!-- Floating Sparkles -->
+                    <div class="floating-element decoration-star" style="top: 20%; left: 15%;">✨</div>
+                    <div class="floating-element decoration-star" style="top: 50%; left: 85%;">✨</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Services Grid -->
+    <section class="collection-section">
+        <div class="container">
+            <div class="collection-grid">
+                <!-- Islamic Stitches -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/abaya1.png" alt="Islamic Stitches">
+                    </div>
+                    <h3>Islamic Stitches</h3>
+                    <p>Traditional and contemporary Islamic wear crafted with modesty and elegance.</p>
+                    <ul class="service-details-list">
+                        <li>Jalabiya (Traditional & Modern)</li>
+                        <li>Thobe / Dishdasha</li>
+                        <li>Abaya (Classic & Designer)</li>
+                        <li>Hajj & Umrah Attire</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Men's Tailoring -->
+                <div class="collection-item reveal" data-delay="0.2">
+                    <div class="collection-image">
+                        <img src="assets/mens-tailoring.jpg" alt="Men's Tailoring">
+                    </div>
+                    <h3>Men's Tailoring</h3>
+                    <p>Professional and traditional men's wear tailored to perfection.</p>
+                    <ul class="service-details-list">
+                        <li>Business Suits (2 & 3-piece)</li>
+                        <li>Senator Styles</li>
+                        <li>Native Wear / Kaftans</li>
+                        <li>Agbada (Traditional)</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Women's Tailoring -->
+                <div class="collection-item reveal" data-delay="0.3">
+                    <div class="collection-image">
+                        <img src="assets/hijabs.png" alt="Women's Tailoring">
+                    </div>
+                    <h3>Women's Tailoring</h3>
+                    <p>Elegant and modest women's fashion for every occasion.</p>
+                    <ul class="service-details-list">
+                        <li>Abayas & Gowns</li>
+                        <li>Corporate/Office Wear</li>
+                        <li>Traditional Attire</li>
+                        <li>Maxi Dresses</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Kids Tailoring -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/set.png" alt="Kids Tailoring">
+                    </div>
+                    <h3>Kids Tailoring</h3>
+                    <p>Adorable and comfortable outfits for your little ones.</p>
+                    <ul class="service-details-list">
+                        <li>Boys Islamic Wear</li>
+                        <li>Girls Modest Outfits</li>
+                        <li>School Uniforms</li>
+                        <li>Teen Fashion</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Alterations -->
+                <div class="collection-item reveal" data-delay="0.2">
+                    <div class="collection-image">
+                        <img src="assets/alterations.jpg" alt="Alterations">
+                    </div>
+                    <h3>Alterations & Fittings</h3>
+                    <p>Perfect fit guaranteed with expert alterations and adjustments.</p>
+                    <ul class="service-details-list">
+                        <li>Hemming & Resizing</li>
+                        <li>Zipper Replacements</li>
+                        <li>Repairs & Mending</li>
+                        <li>Style Modifications</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Uniforms & Bulk -->
+                <div class="collection-item reveal" data-delay="0.3">
+                    <div class="collection-image">
+                        <img src="assets/uniforms.webp" alt="Bulk Orders">
+                    </div>
+                    <h3>Uniforms & Bulk Orders</h3>
+                    <p>Special rates for weddings, events, and bulk tailoring needs.</p>
+                    <ul class="service-details-list">
+                        <li>Mosque & School Uniforms</li>
+                        <li>Wedding Party Outfits</li>
+                        <li>Nikah Ceremonies Staff</li>
+                        <li>Group Orders Discount</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+
+                <!-- Family Wears -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/FamilyWears.jpg" alt="Family Wears">
+                    </div>
+                    <h3>Family Wears</h3>
+                    <p>Beautiful, coordinated modest outfits for the whole family.</p>
+                    <ul class="service-details-list">
+                        <li>Matching Eid Collections</li>
+                        <li>Coordinated Wedding Sets</li>
+                        <li>Family Event Outfits</li>
+                        <li>Matching Abayas & Thobes</li>
+                    </ul>
+                    <a href="index.html#contact" class="btn btn-primary" style="margin: 0 var(--s-24) var(--s-32);">Get
+                        Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">The Journey</span>
+                <h2 class="section-title">How We Create Magic</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step reveal" data-delay="0.1">
+                    <div class="step-number">01</div>
+                    <h3>Consultation</h3>
+                    <p>We discuss your vision, style preferences, and specific measurements to ensure a perfect fit.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.2">
+                    <div class="step-number">02</div>
+                    <h3>Fabric Selection</h3>
+                    <p>Choose from our premium library of high-quality fabrics sourced for modesty and elegance.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.3">
+                    <div class="step-number">03</div>
+                    <h3>Craftsmanship</h3>
+                    <p>Our master tailors meticulously cut and stitch your garment with prayers in every thread.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.4">
+                    <div class="step-number">04</div>
+                    <h3>Final Fitting</h3>
+                    <p>We ensure every detail is perfect before handing over your bespoke piece of modest art.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Customer Love</span>
+                <h2 class="section-title">What Our Sisters Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"The quality is exceptional! I finally found modest clothing that makes me feel beautiful and
+                        confident. JazakAllah khair, Sister Soliha!"</p>
+                    <div class="testimonial-author">
+                        <strong>Aisha R.</strong>
+                        <span>London, UK</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"Every piece is crafted with such care and attention to detail. You can feel the love and faith
+                        in every stitch. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <strong>Fatima M.</strong>
+                        <span>Dubai, UAE</span>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal">
+                    <div class="stars">★★★★★</div>
+                    <p>"SOLIHA STITCHES has transformed my wardrobe. Beautiful designs that honor our values while
+                        keeping up with modern trends. Alhamdulillah!"</p>
+                    <div class="testimonial-author">
+                        <strong>Khadija A.</strong>
+                        <span>Toronto, Canada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Brand Values Section -->
+    <section class="inspiration-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Values in Every Stitch</span>
+                <h2 class="section-title">The Beauty of Haya</h2>
+                <p class="section-description">Our services are more than tailoring—they are a commitment to preserving
+                    your identity with grace.</p>
+            </div>
+            <div class="inspiration-grid">
+                <div class="inspiration-card reveal">
+                    <div class="inspiration-icon">📜</div>
+                    <p>"Verily, Allah is beautiful and He loves beauty."</p>
+                    <cite>— Prophet Muhammad ﷺ</cite>
+                </div>
+                <div class="inspiration-card reveal">
+                    <div class="inspiration-icon">🛡️</div>
+                    <p>"Dressing properly is an armor of dignity and a crown of grace for the believer."</p>
+                    <cite>— Motivational Wisdom</cite>
+                </div>
+                <div class="inspiration-card reveal">
+                    <div class="inspiration-icon">💎</div>
+                    <p>"Elegance is not about being noticed, it's about being remembered for your character and faith."
+                    </p>
+                    <cite>— SOLIHA STITCHES Philosophy</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Client Love</span>
+                <h2 class="section-title">What Our Sisters Say</h2>
+            </div>
+
+            <div class="testimonial-grid layout-3-col">
+                <!-- 1 -->
+                <div class="testimonial-card reveal" data-delay="0.1">
+                    <div class="stars">★★★★★</div>
+                    <p>"I ordered a custom Abaya for Eid and it was absolutely stunning. The fit was perfect and the
+                        fabric quality is unmatched. Soliha really listens to what you want."</p>
+                    <div class="client-info">— Amina Y., <span>Ibadan</span></div>
+                </div>
+                <!-- 2 -->
+                <div class="testimonial-card reveal" data-delay="0.2">
+                    <div class="stars">★★★★★</div>
+                    <p>"The level of detail in my Nikah dress was breathtaking. I felt so elegant yet modest. Everyone
+                        kept asking where I got it from!"</p>
+                    <div class="client-info">— Zainab A., <span>Lagos</span></div>
+                </div>
+                <!-- 3 -->
+                <div class="testimonial-card reveal" data-delay="0.3">
+                    <div class="stars">★★★★★</div>
+                    <p>"Professional service from start to finish. The packaging, the delivery time, and the dress
+                        itself—everything was premium."</p>
+                    <div class="client-info">— Fatimah R., <span>Osogbo</span></div>
+                </div>
+                <!-- 4 -->
+                <div class="testimonial-card reveal" data-delay="0.1">
+                    <div class="stars">★★★★★</div>
+                    <p>"It's hard to find stylish modest wear that doesn't compromise on quality. Soliha Stitches is my
+                        go-to now. Highly recommended!"</p>
+                    <div class="client-info">— Khadijah B., <span>Abuja</span></div>
+                </div>
+                <!-- 5 -->
+                <div class="testimonial-card reveal" data-delay="0.2">
+                    <div class="stars">★★★★★</div>
+                    <p>"I tried their ready-to-wear collection and the sizing is spot on. The fabrics are breathable and
+                        perfect for the Nigerian weather."</p>
+                    <div class="client-info">— Maryam K., <span>Ilorin</span></div>
+                </div>
+                <!-- 6 -->
+                <div class="testimonial-card reveal" data-delay="0.3">
+                    <div class="stars">★★★★★</div>
+                    <p>"Just received my order to the UK! Super fast shipping and the clothes are even more beautiful in
+                        person. Thank you!"</p>
+                    <div class="client-info">— Sarah J., <span>London</span></div>
+                </div>
+                <!-- 7 -->
+                <div class="testimonial-card reveal" data-delay="0.1">
+                    <div class="stars">★★★★★</div>
+                    <p>"The customer service is top-notch. They helped me choose the right fabric for my skin tone and
+                        the result was magic."</p>
+                    <div class="client-info">— Aisha M., <span>Saki</span></div>
+                </div>
+                <!-- 8 -->
+                <div class="testimonial-card reveal" data-delay="0.2">
+                    <div class="stars">★★★★★</div>
+                    <p>"Finally a brand that understands true modesty without making it look boring. I feel like a queen
+                        in my new set."</p>
+                    <div class="client-info">— Halima U., <span>Kano</span></div>
+                </div>
+                <!-- 9 -->
+                <div class="testimonial-card reveal" data-delay="0.3">
+                    <div class="stars">★★★★★</div>
+                    <p>"I love how they pay attention to the little details—the stitching, the hems, everything is neat.
+                        Worth every Naira."</p>
+                    <div class="client-info">— Omobolanle T., <span>Oyo</span></div>
+                </div>
+                <!-- 10 -->
+                <div class="testimonial-card reveal" data-delay="0.2">
+                    <div class="stars">★★★★★</div>
+                    <p>"My daughter loves her mini-hijab set. It's so cute and comfortable for her. Will definitely
+                        order more."</p>
+                    <div class="client-info">— Mrs. Lawal, <span>Ibadan</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h4>How do I place a custom order?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can start by booking a consultation via WhatsApp or Email. We'll discuss your design,
+                            measurements, and fabric choice to create your perfect piece.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h4>Do you ship internationally?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we ship worldwide! Shipping costs and delivery times vary by location, and we'll provide
+                            details during your consultation.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h4>How long does a custom outfit take?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Typically, custom garments take 2-4 weeks to complete, depending on the complexity of the
+                            design and our current order volume.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h4>Can I provide my own fabric?</h4>
+                        <span class="faq-icon">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We accept customer-provided fabrics, or you can choose from our hand-picked
+                            selection of premium materials.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="contact-section">
+        <div class="container center">
+            <div class="contact-text reveal">
+                <h2>Ready to Elevate Your Style?</h2>
+                <p>Get in touch for a bespoke consultation and bring your vision to life.</p>
+                <div class="hero-buttons center" style="justify-content: center;">
+                    <a href="#" data-whatsapp-template="quote" class="btn btn-primary" target="_blank">Book a
+                        Consultation</a>
+                    <a href="mailto:olatunjisoliatmodupeoluwa@gmail.com" class="btn btn-secondary">Email Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Apprenticeship Registration Section -->
+    <section id="apprenticeship" class="section apprenticeship-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Heritage & Legacy</span>
+                <h2 class="section-title">Solihah Apprenticeship</h2>
+                <p>Passionate about modest fashion? Join our digital atelier and learn the art of bespoke tailoring.</p>
+            </div>
+            <div class="apprenticeship-container reveal">
+                <form id="apprentice-form" class="apprentice-form">
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label for="app-name">Full Name</label>
+                            <input type="text" id="app-name" name="name" placeholder="Assalamu Alaikum, my name is..."
+                                required>
+                        </div>
+                        <div class="input-group">
+                            <label for="app-email">Email Address</label>
+                            <input type="email" id="app-email" name="email" placeholder="example@gmail.com" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="app-phone">Phone Number</label>
+                            <input type="tel" id="app-phone" name="phone" placeholder="+234..." required>
+                        </div>
+                        <div class="input-group">
+                            <label for="app-experience">Prior Experience</label>
+                            <select id="app-experience" name="experience">
+                                <option value="beginner">Beginner (Little to no experience)</option>
+                                <option value="intermediate">Intermediate (Can stitch basic items)</option>
+                                <option value="advanced">Advanced (Professional tailor)</option>
+                            </select>
+                        </div>
+                        <div class="input-group full-width">
+                            <label for="app-motivation">Why do you want to learn from Soliha Stitches?</label>
+                            <textarea id="app-motivation" name="motivation" rows="4"
+                                placeholder="Tell us about your passion for modest fashion..." required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">
+                        Submit Application
+                    </button>
+                    <div id="app-status" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>SOLIHA STITCHES</h3>
+                    <p>Crafting modest fashion with faith, love, and excellence since 2020.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="journal.html">Journal</a></li>
+                            <li><a href="services.html">Services</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="https://www.instagram.com/soliatstitches" target="_blank">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/Olamcashy" target="_blank">Facebook</a></li>
+                            <li><a href="https://www.tiktok.com/@soliatstitches" target="_blank">TikTok</a></li>
+                            <li><a href="https://wa.me/2349045308990" target="_blank">WhatsApp</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contact</h4>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
+                        <a href="admin-login.html"
+                            style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
+                            Access</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SOLIHA STITCHES. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary"
+        style="position: fixed; bottom: 30px; right: 30px; border-radius: 50%; width: 50px; height: 50px; display: none; z-index: 1000; padding: 0; align-items: center; justify-content: center;">↑</button>
+
+    <!-- Measurement Guide Modal -->
+    <div id="measurement-modal" class="modal">
+        <div class="modal-content reveal">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <span class="section-subtitle">Bespoke Excellence</span>
+                <h2 class="section-title">Measure Like a Queen</h2>
+                <p>Follow our guide to ensure your custom garment fits perfectly.</p>
+            </div>
+            <div class="modal-body">
+                <div class="measurement-grid">
+                    <div class="measurement-diagram">
+                        <div class="queen-figure">
+                            <div class="measure-line line-bust" data-label="Bust"></div>
+                            <div class="measure-line line-waist" data-label="Waist"></div>
+                            <div class="measure-line line-hips" data-label="Hips"></div>
+                            <div class="measure-line line-length" data-label="Total Length"></div>
+                        </div>
+                    </div>
+                    <div class="measurement-form">
+                        <div class="input-group">
+                            <label>Hps to Hem (Length)</label>
+                            <input type="number" id="m-length" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Bust Circ (Fullest Part)</label>
+                            <input type="number" id="m-bust" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Waist Circ</label>
+                            <input type="number" id="m-waist" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Hip Circ (Fullest Part)</label>
+                            <input type="number" id="m-hips" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Shoulder Width</label>
+                            <input type="number" id="m-shoulder" placeholder="Centimeters">
+                        </div>
+                        <button id="submit-measurements" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            Share via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="currency.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - SOLIHA STITCHES</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>SOLIHA STITCHES</h1>
+                    <p class="tagline">Modest. Elegant. Faith-Inspired.</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html" class="active">Shop</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="admin-login.html" style="color: var(--accent-gold); font-weight: 700;">Admin</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="menu-toggle" aria-label="Toggle menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div style="height: 100px;"></div>
+
+    <section class="collection-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-subtitle">Our Collection</span>
+                <h2 class="section-title">Latest Arrivals</h2>
+            </div>
+
+            <!-- This grid will be populated by script.js ProductLoader -->
+            <div class="collection-grid" id="shop-grid"></div>
+        </div>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <h3>SOLIHA STITCHES</h3>
+                        <p>Crafting modest fashion with faith, love, and excellence since 2020.</p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="shop.html">Shop</a></li>
+                                <li><a href="journal.html">Journal</a></li>
+                                <li><a href="services.html">Services</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="https://www.instagram.com/soliatstitches" target="_blank">Instagram</a>
+                                </li>
+                                <li><a href="https://www.facebook.com/Olamcashy" target="_blank">Facebook</a></li>
+                                <li><a href="https://www.tiktok.com/@soliatstitches" target="_blank">TikTok</a></li>
+                                <li><a href="https://wa.me/2349045308990" target="_blank">WhatsApp</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Contact</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                            <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
+                            <a href="admin-login.html"
+                                style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
+                                Access</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SOLIHA STITCHES. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+        <script>
+            // Force ProductLoader to run on this specific grid
+            document.addEventListener('DOMContentLoaded', () => {
+                const loader = new ProductLoader();
+                // Override container to use our shop-grid
+                loader.container = document.getElementById('shop-grid');
+                loader.loadProducts();
+            });
+        </script>
+</body>
+
+</html>

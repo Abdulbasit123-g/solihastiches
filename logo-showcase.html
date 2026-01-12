@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLIHA STITCHES - Logo Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2d6455;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .logo-section {
+            background: white;
+            border-radius: 16px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo-title {
+            font-size: 1.5rem;
+            color: #2d6455;
+            margin-bottom: 2rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .logo-display {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            background: #f8f9fa;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+        }
+
+        .logo-display.dark {
+            background: #2d6455;
+        }
+
+        .logo-display.pattern {
+            background: linear-gradient(45deg, #2d6455 25%, transparent 25%),
+                linear-gradient(-45deg, #2d6455 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, #2d6455 75%),
+                linear-gradient(-45deg, transparent 75%, #2d6455 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+            background-color: white;
+        }
+
+        .usage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .usage-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 12px;
+            border-left: 4px solid #d4af6a;
+        }
+
+        .usage-card h3 {
+            color: #2d6455;
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .usage-card p {
+            color: #6c757d;
+            line-height: 1.6;
+        }
+
+        code {
+            background: #2d6455;
+            color: #d4af6a;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: #2d6455;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background: #3d7865;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(45, 100, 85, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🧵 SOLIHA STITCHES Logo</h1>
+
+        <!-- Main Logo -->
+        <div class="logo-section">
+            <h2 class="logo-title">Full Logo - Light Background</h2>
+            <div class="logo-display">
+                <img src="assets/logo.svg" alt="SOLIHA STITCHES Logo" style="width: 600px; max-width: 100%;">
+            </div>
+            <p style="text-align: center; color: #6c757d; margin-bottom: 1rem;">
+                Use this version for headers, business cards, and light backgrounds
+            </p>
+            <div style="text-align: center;">
+                <a href="assets/logo.svg" download class="download-btn">Download Full Logo (SVG)</a>
+            </div>
+        </div>
+
+        <!-- Main Logo Dark Background -->
+        <div class="logo-section">
+            <h2 class="logo-title">Full Logo - Dark Background</h2>
+            <div class="logo-display dark">
+                <img src="assets/logo.svg" alt="SOLIHA STITCHES Logo"
+                    style="width: 600px; max-width: 100%; filter: brightness(1.8);">
+            </div>
+            <p style="text-align: center; color: #6c757d;">
+                Use this version for dark backgrounds and premium presentations
+            </p>
+        </div>
+
+        <!-- Icon Logo -->
+        <div class="logo-section">
+            <h2 class="logo-title">Icon / Favicon</h2>
+            <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                <div>
+                    <div class="logo-display" style="width: 200px; height: 200px;">
+                        <img src="assets/logo-icon.svg" alt="SOLIHA STITCHES Icon" style="width: 150px;">
+                    </div>
+                    <p style="text-align: center; color: #6c757d; margin-top: 1rem;">Large (150px)</p>
+                </div>
+                <div>
+                    <div class="logo-display" style="width: 120px; height: 120px;">
+                        <img src="assets/logo-icon.svg" alt="SOLIHA STITCHES Icon" style="width: 64px;">
+                    </div>
+                    <p style="text-align: center; color: #6c757d; margin-top: 1rem;">Medium (64px)</p>
+                </div>
+                <div>
+                    <div class="logo-display" style="width: 80px; height: 80px;">
+                        <img src="assets/logo-icon.svg" alt="SOLIHA STITCHES Icon" style="width: 32px;">
+                    </div>
+                    <p style="text-align: center; color: #6c757d; margin-top: 1rem;">Small (32px)</p>
+                </div>
+            </div>
+            <p style="text-align: center; color: #6c757d; margin: 2rem 0 1rem;">
+                Use for social media profile pictures, app icons, and favicons
+            </p>
+            <div style="text-align: center;">
+                <a href="assets/logo-icon.svg" download class="download-btn">Download Icon (SVG)</a>
+            </div>
+        </div>
+
+        <!-- Usage Guidelines -->
+        <div class="logo-section">
+            <h2 class="logo-title">Usage Guidelines</h2>
+            <div class="usage-grid">
+                <div class="usage-card">
+                    <h3>🎨 Color Scheme</h3>
+                    <p>Primary: Deep Emerald Green <code>#2d6455</code></p>
+                    <p>Accent: Gold <code>#d4af6a</code></p>
+                    <p>Maintain these colors for brand consistency</p>
+                </div>
+
+                <div class="usage-card">
+                    <h3>📏 Spacing</h3>
+                    <p>Always maintain clear space around the logo equal to the height of the tagline</p>
+                    <p>Never stretch or distort the logo</p>
+                </div>
+
+                <div class="usage-card">
+                    <h3>💼 Applications</h3>
+                    <p>Website header, business cards, signage, packaging, social media, uniforms, invoices, receipts
+                    </p>
+                </div>
+
+                <div class="usage-card">
+                    <h3>✨ File Format</h3>
+                    <p>SVG format is scalable to any size without quality loss</p>
+                    <p>Perfect for web, print, and digital applications</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Implementation -->
+        <div class="logo-section">
+            <h2 class="logo-title">HTML Implementation</h2>
+            <p style="margin-bottom: 1rem; color: #6c757d;">To use the logo on your website:</p>
+
+            <div style="background: #2d6455; padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem;">
+                <code style="display: block; background: transparent; color: #d4af6a;">
+                    &lt;img src="assets/logo.svg" alt="SOLIHA STITCHES" style="height: 60px;"&gt;
+                </code>
+            </div>
+
+            <p style="color: #6c757d;">For the favicon (icon in browser tab):</p>
+            <div style="background: #2d6455; padding: 1.5rem; border-radius: 8px; margin-top: 1rem;">
+                <code style="display: block; background: transparent; color: #d4af6a;">
+                    &lt;link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg"&gt;
+                </code>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin: 3rem 0; padding: 2rem; background: white; border-radius: 16px;">
+            <h2 style="color: #2d6455; font-family: 'Playfair Display', serif; margin-bottom: 1rem;">
+                Ready to Use! 🎉
+            </h2>
+            <p style="color: #6c757d; font-size: 1.1rem;">
+                Your professional logo is now integrated into your website.<br>
+                Visit <a href="index.html" style="color: #2d6455; font-weight: 600;">your website</a> to see it in
+                action!
+            </p>
+        </div>
+    </div>
+</body>
+
+</html>

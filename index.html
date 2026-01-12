@@ -1,0 +1,2091 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLIHA STITCHES | Premium Modest Fashion</title>
+    <meta name="description"
+        content="Discover elegant, modest fashion that honors your faith. SOLIHA STITCHES offers premium Islamic clothing with modern style and timeless grace. Bespoke Abayas, Hijabs, and Modest Wears.">
+    <meta name="keywords"
+        content="Modest Fashion, Islamic Clothing, Abaya, Hijab, Niqab, Tailoring, Nigeria, Bespoke Fashion">
+    <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+    <link rel="shortcut icon" href="assets/logo-icon.svg">
+
+    <!-- Social Meta Tags -->
+    <meta property="og:title" content="SOLIHA STITCHES | Premium Modest Fashion">
+    <meta property="og:description"
+        content="Discover elegant, modest fashion that honors your faith. Premium Islamic clothing with modern style and timeless grace.">
+    <meta property="og:image" content="https://solihastitches.com/assets/logo.png">
+    <meta property="og:url" content="https://solihastitches.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SOLIHA STITCHES | Premium Modest Fashion">
+    <meta name="twitter:description" content="Discover elegant, modest fashion with modern style and timeless grace.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- SEO Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ClothingStore",
+      "name": "SOLIHA STITCHES",
+      "image": "https://solihastitches.com/assets/logo.png",
+      "@id": "https://solihastitches.com",
+      "url": "https://solihastitches.com",
+      "telephone": "09045308990",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "South-West Nigeria",
+        "addressLocality": "Lagos",
+        "addressCountry": "NG"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 6.5244,
+        "longitude": 3.3792
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.instagram.com/soliatstitches",
+        "https://www.facebook.com/Olamcashy",
+        "https://www.tiktok.com/@soliatstitches"
+      ],
+      "priceRange": "₦₦"
+    }
+    </script>
+
+    <!-- Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <style>
+        @keyframes pulse-glow {
+            0% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4);
+            }
+
+            70% {
+                box-shadow: 0 0 0 20px rgba(212, 175, 55, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(212, 175, 55, 0);
+            }
+        }
+
+        .profile-image-container:hover .profile-image {
+            transform: scale(1.05);
+            transition: transform 0.5s ease;
+        }
+
+        .profile-glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: 50%;
+            /* Adjust if image is rect */
+            pointer-events: none;
+            animation: pulse-glow 3s infinite;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Page Loader -->
+
+
+
+
+
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <h1>SOLIHA STITCHES</h1>
+                    <p class="tagline">Modest. Elegant. Faith-Inspired.</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home" data-t="home">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="journal.html">Journal</a></li>
+                    <li><a href="#services" data-t="services">Services</a></li>
+                    <li><a href="#about" data-t="about">About</a></li>
+                    <li><a href="#gallery" data-t="gallery">Gallery</a></li>
+                    <li><a href="#contact" data-t="contact">Contact</a></li>
+                    <li><a href="admin-login.html" style="color: var(--accent-gold); font-weight: 700;">Admin</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <button class="wishlist-trigger" onclick="wishlistManager.toggleModal()" aria-label="View Wishlist"
+                        style="position: relative; background: none; border: none; cursor: pointer; color: var(--text-primary); margin-right: 1.5rem; display: flex; align-items: center;">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 000-7.78z">
+                            </path>
+                        </svg>
+                        <span class="wishlist-count"
+                            style="position: absolute; top: -8px; right: -8px; background: var(--accent-gold); color: var(--primary-deep); font-size: 0.7rem; font-weight: bold; width: 18px; height: 18px; border-radius: 50%; display: none; align-items: center; justify-content: center;">0</span>
+                    </button>
+                    <div class="lang-switcher">
+                        <select class="currency-select" id="currency-select" title="Switch Currency">
+                            <option value="NGN">₦ NGN</option>
+                            <option value="USD">$ USD</option>
+                            <option value="GBP">£ GBP</option>
+                        </select>
+                        <!-- Spiritual Widget -->
+                        <div id="prayer-widget" class="prayer-widget">
+                            <span id="next-prayer-name">...</span>
+                            <span id="next-prayer-time">--:--</span>
+                        </div>
+                        <div class="lang-toggle" id="lang-toggle">EN | AR</div>
+                    </div>
+                    <a href="login.html" class="account-trigger" aria-label="Account" id="nav-auth-btn"
+                        style="color: var(--text-primary); margin-right: 1.5rem; display: flex; align-items: center;">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+                </div>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <span class="hero-subtitle">Premium Islamic & General Tailoring</span>
+                    <h2 class="hero-title">SOLIHA STITCHES</h2>
+                    <p class="hero-description">Master tailors specializing in Islamic attire, modest fashion, and
+                        premium custom garments. From Jalabiya and Thobe to elegant suits and traditional wear - we
+                        bring your vision to life with exceptional craftsmanship and faith-inspired excellence.</p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn btn-primary">Our Services</a>
+                        <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                    </div>
+                </div>
+                <div class="hero-decoration">
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                    <!-- Floating Sparkles -->
+                    <div class="floating-element decoration-star" style="top: 10%; left: 20%;">✨</div>
+                    <div class="floating-element decoration-star" style="top: 40%; left: 80%;">✨</div>
+                    <div class="floating-element decoration-star" style="top: 70%; left: 10%;">✨</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Islamic Quote Section -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-card reveal">
+                <svg class="quote-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10 7C10 7 9 8 9 10C9 12 10 13 11 13C12 13 13 12 13 11C13 10 12 9 11 9C10.5 9 10 9.5 10 10C10 9.5 10 8 10.5 7.5C11 7 11.5 7 11.5 7M16 7C16 7 15 8 15 10C15 12 16 13 17 13C18 13 19 12 19 11C19 10 18 9 17 9C16.5 9 16 9.5 16 10C16 9.5 16 8 16.5 7.5C17 7 17.5 7 17.5 7"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                <blockquote>
+                    <p>"O children of Adam, We have bestowed upon you clothing to conceal your private parts and as
+                        adornment. But the clothing of righteousness - that is best."</p>
+                    <cite>— Quran 7:26</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium | Signature Craftsmanship (Parallax) -->
+    <section class="parallax-craftsmanship">
+        <div class="parallax-bg" id="craftsmanship-parallax"></div>
+        <div class="parallax-overlay"></div>
+        <div class="container">
+            <div class="craft-content reveal">
+                <span class="section-subtitle"
+                    style="color: var(--accent-gold); border-bottom: 1px solid var(--accent-gold); padding-bottom: 5px; margin-bottom: 1.5rem;">The
+                    Soul of Tailoring</span>
+                <h2 class="craft-title">Signature Craftsmanship</h2>
+                <p class="craft-description">Every stitch is a testament to our dedication. We blend age-old traditions
+                    with modern precision to create garments that aren't just worn, but lived in.</p>
+                <div class="craft-cta" style="margin-top: 2.5rem;">
+                    <a href="#services" class="btn btn-secondary"
+                        style="border-color: var(--accent-gold); color: var(--accent-gold);">Explore the Artistry</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About / Profile Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Meet The Designer</span>
+                <h2 class="section-title">Crafting Modest Fashion with Love</h2>
+            </div>
+            <div class="about-content">
+                <div class="profile-card reveal-left">
+                    <div class="profile-image-container">
+                        <div class="profile-image-wrapper">
+                            <img src="assets/profile.jpg" alt="Olatunji Soliat - Designer & Founder"
+                                class="profile-image">
+                            <div class="profile-glow"></div>
+                        </div>
+                        <div class="profile-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>Assalamu Alaikum! I'm Olatunji Soliat</h3>
+                    <p class="about-intro">Founder, designer, and a sister in faith committed to creating beautiful
+                        modest fashion that honors our Islamic values.</p>
+                    <div class="about-details">
+                        <p>SOLIHA STITCHES was born from a simple belief: that modesty and style are not mutually
+                            exclusive. Every piece in our collection is thoughtfully designed to empower Muslim women to
+                            express their faith with confidence and grace.</p>
+                        <p>With years of experience in modest fashion and a deep love for beautiful craftsmanship, I
+                            personally oversee every design to ensure it meets the highest standards of quality,
+                            comfort, and Islamic principles.</p>
+                        <p>Each stitch carries a prayer, each design tells a story, and every piece is made with the
+                            intention of helping you feel beautiful while staying true to your values.</p>
+                    </div>
+                    <div class="values-grid">
+                        <div class="value-item reveal">
+                            <div class="value-icon">✨</div>
+                            <h4>Quality First</h4>
+                            <p>Premium fabrics and meticulous craftsmanship</p>
+                        </div>
+                        <div class="value-item reveal">
+                            <div class="value-icon">🤲</div>
+                            <h4>Faith-Centered</h4>
+                            <p>Designed with Islamic modesty at heart</p>
+                        </div>
+                        <div class="value-item reveal">
+                            <div class="value-icon">💚</div>
+                            <h4>Every Occasion</h4>
+                            <p>From daily wear to special events, we tailor it all</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">The Journey</span>
+                <h2 class="section-title">How We Create Magic</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step reveal" data-delay="0.1">
+                    <div class="step-number">01</div>
+                    <h3>Consultation</h3>
+                    <p>We discuss your vision, style preferences, and specific measurements to ensure a perfect fit.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.2">
+                    <div class="step-number">02</div>
+                    <h3>Fabric Selection</h3>
+                    <p>Choose from our premium library of high-quality fabrics sourced for modesty and elegance.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.3">
+                    <div class="step-number">03</div>
+                    <h3>Craftsmanship</h3>
+                    <p>Our master tailors meticulously cut and stitch your garment with prayers in every thread.</p>
+                </div>
+                <div class="process-step reveal" data-delay="0.4">
+                    <div class="step-number">04</div>
+                    <h3>Final Fitting</h3>
+                    <p>We ensure every detail is perfect before handing over your bespoke piece of modest art.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fabric Atelier Section -->
+    <section id="fabric-atelier" class="section fabric-atelier">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Exquisite Textures</span>
+                <h2 class="section-title">The Fabric Atelier</h2>
+                <p>Discover the tactile soul of our creations through our digital texture explorer.</p>
+            </div>
+            <div class="fabric-explorer-container reveal">
+                <div class="fabric-main-display">
+                    <div id="fabric-lens" class="fabric-lens"></div>
+                    <img id="active-fabric-img"
+                        src="https://images.unsplash.com/photo-1574169208507-84376144848b?auto=format&fit=crop&q=80&w=1200"
+                        alt="Premium Fabric Texture">
+                </div>
+                <div class="fabric-sidebar">
+                    <div class="fabric-nav">
+                        <button class="fabric-pill active"
+                            data-img="https://images.unsplash.com/photo-1574169208507-84376144848b?auto=format&fit=crop&q=80&w=1200"
+                            data-name="Pure Morrocan Silk"
+                            data-desc="A lightweight, high-lustre fabric with a fluid drape, perfect for gala abayas."
+                            data-breath="90" data-drape="95">Silk</button>
+                        <button class="fabric-pill"
+                            data-img="https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&q=80&w=1200"
+                            data-name="Royal Nidha"
+                            data-desc="The gold standard of abaya fabrics. Cool to the touch, deep black, and exceptionally breathable."
+                            data-breath="98" data-drape="85">Nidha</button>
+                        <button class="fabric-pill"
+                            data-img="https://images.unsplash.com/photo-1620783770629-1225728a666e?auto=format&fit=crop&q=80&w=1200"
+                            data-name="Premium Turkish Crepe"
+                            data-desc="Textured and crease-resistant. The ideal choice for sophisticated everyday tailoring."
+                            data-breath="75" data-drape="80">Crepe</button>
+                    </div>
+                    <div class="fabric-details">
+                        <h3 id="fabric-name">Pure Morrocan Silk</h3>
+                        <p id="fabric-desc">A lightweight, high-lustre fabric with a fluid drape, perfect for gala
+                            abayas.</p>
+                        <div class="fabric-specs">
+                            <div class="spec-item">
+                                <span>Breathability</span>
+                                <div class="spec-bar">
+                                    <div id="spec-breath" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="spec-item">
+                                <span>Drape</span>
+                                <div class="spec-bar">
+                                    <div id="spec-drape" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Seasonal Lookbook (Parallax) -->
+    <section id="lookbook" class="lookbook-parallax-section">
+        <div class="parallax-bg"
+            style="background-image: url('https://images.unsplash.com/photo-1583329015053-f726715f3ec7?auto=format&fit=crop&q=80&w=1920');">
+        </div>
+        <div class="parallax-overlay"></div>
+        <div class="container">
+            <div class="parallax-content reveal">
+                <span class="parallax-year">Winter 2026</span>
+                <h2 class="parallax-title">The Sahara Bloom Collection</h2>
+                <p>A fusion of desert warmth and royal elegance. Hand-stitched for the modern Ameera.</p>
+                <button class="btn btn-gold" onclick="window.location.href='services.html'">Explore the
+                    Collection</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind the Veil (Atelier Video) -->
+    <section id="atelier-video" class="section section-dark atelier-video-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">The Art of Creation</span>
+                <h2 class="section-title">Behind the Veil</h2>
+                <p>Witness the meticulously slow art of hand-stitching in our private studio.</p>
+            </div>
+            <div class="video-window reveal">
+                <div class="video-placeholder">
+                    <img src="https://images.unsplash.com/photo-1549439602-43ebca2327af?auto=format&fit=crop&q=80&w=1200"
+                        alt="Atelier Video Placeholder">
+                    <div class="play-btn-circle"
+                        onclick="alert('In a live environment, this would launch a cinematic BTS video.')">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="collection-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Our Expertise</span>
+                <h2 class="section-title">Professional Tailoring Services</h2>
+                <p class="section-description">From Islamic attire to contemporary fashion - we tailor perfection for
+                    every occasion</p>
+            </div>
+            <div class="collection-grid">
+                <!-- Islamic Stitches -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/abaya1.png" alt="Islamic Stitches - Jalabiya, Thobe, Abaya"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Islamic Stitches</h3>
+                    <p>Jalabiya • Thobe • Abaya • Jubbah • Kaftan • Agbada</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Men's Tailoring -->
+                <div class="collection-item reveal" data-delay="0.2">
+                    <div class="collection-image">
+                        <img src="assets/mens-tailoring.jpg" alt="Men's Tailoring - Premium Thobe and Kaftan"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Men's Tailoring</h3>
+                    <p>Suits • Senator Styles • Native Wear • Kaftans</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Women's Tailoring -->
+                <div class="collection-item reveal" data-delay="0.3">
+                    <div class="collection-image">
+                        <img src="assets/hijabs.png" alt="Women's Tailoring - Abayas, Gowns"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Women's Tailoring</h3>
+                    <p>Abayas • Gowns • Modest Fashion • Corporate Wear</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Kids Tailoring -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/set.png" alt="Kids Tailoring"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Kids Tailoring</h3>
+                    <p>Islamic Wear • Party Outfits • Uniforms • Teen Fashion</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Alterations & Fittings -->
+                <div class="collection-item reveal" data-delay="0.2">
+                    <div class="collection-image">
+                        <img src="assets/alterations.jpg" alt="Alterations & Fittings - Professional Tailoring"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Alterations & Fittings</h3>
+                    <p>Hemming • Resizing • Repairs • Custom Fittings</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Uniforms & Bulk Orders -->
+                <div class="collection-item reveal" data-delay="0.3">
+                    <div class="collection-image">
+                        <img src="assets/islamic-uniforms-bulk.jpg"
+                            alt="Uniforms & Bulk Orders - Muslim School Uniforms"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Uniforms & Bulk Orders</h3>
+                    <p>Schools • Mosques • Weddings • Corporate Events</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+
+                <!-- Family Wears -->
+                <div class="collection-item reveal" data-delay="0.1">
+                    <div class="collection-image">
+                        <img src="assets/FamilyWears.jpg" alt="Family Wears - Coordinated Modest Outfits"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <h3>Family Wears</h3>
+                    <p>Coordinated Eid Sets • Matching Abayas & Thobes</p>
+                    <button class="btn-link" onclick="window.location.href='services.html'">Explore Collection
+                        →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section (Design Process) -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Behind the Seams</span>
+                <h2 class="section-title">The Art of Couture</h2>
+                <p class="section-description">From your vision to the final stitch, experience the journey of true
+                    bespoke tailoring.</p>
+            </div>
+
+            <div class="process-grid">
+                <!-- Step 1 -->
+                <div class="process-card reveal">
+                    <div class="process-icon">✏️</div>
+                    <div class="process-content">
+                        <h3>Consultation</h3>
+                        <p>We begin by understanding your unique style, modesty requirements, and the occasion. Every
+                            detail matters.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="process-card reveal" data-delay="0.1">
+                    <div class="process-icon">🧶</div>
+                    <div class="process-content">
+                        <h3>Fabric Selection</h3>
+                        <p>Choose from our curated collection of premium, opaque fabrics that drape elegantly and
+                            breathe well.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="process-card reveal" data-delay="0.2">
+                    <div class="process-icon">✂️</div>
+                    <div class="process-content">
+                        <h3>Pattern & Cut</h3>
+                        <p>Your measurements are translated into a custom pattern. We cut with precision to ensure a
+                            flawless fit.</p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="process-card reveal" data-delay="0.3">
+                    <div class="process-icon">🧵</div>
+                    <div class="process-content">
+                        <h3>Sewn & Finished</h3>
+                        <p>Our expert artisans sew your garment with reinforced seams and hand-finish delicate details.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Styling Assistant (Haya AI) -->
+    <section id="haya-ai" class="section section-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-subtitle">Personalized Elegance</span>
+                <h2 class="section-title">Haya AI Styling Assistant</h2>
+                <p>Allow our intelligent assistant to curate the perfect ensemble for your next milestone.</p>
+            </div>
+            <div class="ai-assistant-container reveal">
+                <div class="ai-interaction-box">
+                    <div class="ai-chat-window" id="ai-chat-window">
+                        <div class="ai-message bot">
+                            Assalamu Alaikum! I am Haya, your personal stylist. What fashion or modesty questions can I
+                            assist you with today?
+                        </div>
+                    </div>
+                    <div class="ai-options" id="ai-options">
+                        <button class="ai-chip" data-value="wedding">Wedding Look</button>
+                        <button class="ai-chip" data-value="eid">Eid Elegance</button>
+                        <button class="ai-chip" data-value="modesty">Modesty Tips</button>
+                        <button class="ai-chip" data-value="care">Garment Care</button>
+                    </div>
+                    <div class="ai-input-area">
+                        <input type="text" id="ai-chat-input"
+                            placeholder="Ask anything about fashion, care, or modesty..." autocomplete="off">
+                        <button id="ai-chat-send" class="btn btn-gold btn-sm">Ask Haya</button>
+                    </div>
+                    <button id="ai-restart" class="btn btn-outline btn-sm"
+                        style="display: none; margin-top: 1rem;">Start Over</button>
+                </div>
+                <div id="ai-results" class="ai-results-grid" style="display: none;">
+                    <!-- Results will be injected here -->
+                </div>
+                <div class="ai-controls">
+                    <button id="ai-restart" class="btn btn-outline" style="display: none;">Start Over</button>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Sunnah Style Journal -->
+    <section class="section section-dark" style="background: var(--primary-dark); padding-top: 0;">
+        <div class="container">
+            <div id="sunnah-blog-dashboard" class="reveal"
+                style="padding: 2rem; border: 1px solid var(--accent-gold-soft); border-radius: 12px; background: rgba(0,0,0,0.2);">
+                <!-- Dynamically Injected -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Our Portfolio</span>
+                <h2 class="section-title">The Lookbook</h2>
+                <p class="section-description">A curated showcase of our finest bespoke creations and modest fashion
+                    excellence.</p>
+            </div>
+
+            <div class="gallery-controls reveal">
+                <div class="search-box">
+                    <input type="text" id="gallery-search" placeholder="Search creations (e.g., Abaya, Silk)...">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="M21 21l-4.35-4.35" />
+                    </svg>
+                </div>
+                <div class="filter-group">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="modest">Modest Wears</button>
+                    <button class="filter-btn" data-filter="abaya">Abayas</button>
+                    <button class="filter-btn" data-filter="hijab">Hijabs</button>
+                    <button class="filter-btn" data-filter="niqab">Niqabs</button>
+                    <button class="filter-btn" data-filter="babies">Babies & Kids</button>
+                    <button class="filter-btn" data-filter="fabric_hijab">Hijab Fabrics</button>
+                    <button class="filter-btn" data-filter="fabric">Fabrics</button>
+                </div>
+            </div>
+            <div class="lookbook-grid">
+                <!-- Abaya Showcase -->
+                <div class="gallery-item tall reveal" data-category="abaya" data-title="Royal Abaya Premium Collection"
+                    data-delay="0.1" onclick="productModal.open('prod_abaya_001')">
+                    <img src="assets/abaya1.png" alt="Bespoke Abaya">
+                    <div class="gallery-overlay">
+                        <h4>Royal Abaya</h4>
+                        <span>Premium Collection</span>
+                    </div>
+                </div>
+                <!-- Family Wears (Added per request) -->
+                <div class="gallery-item reveal" data-category="dress" data-title="Family Wears Coordinated Sets"
+                    data-delay="0.15" onclick="productModal.open('prod_family_001')">
+                    <img src="assets/FamilyWears.jpg" alt="Family Outfits">
+                    <div class="gallery-overlay">
+                        <h4>Family Wears</h4>
+                        <span>Coordinated Sets</span>
+                    </div>
+                </div>
+                <!-- Men's Tailoring -->
+                <div class="gallery-item wide reveal" data-category="kaftan"
+                    data-title="Men's Kaftan Traditional Excellence" data-delay="0.2"
+                    onclick="productModal.open('prod_mens_001')">
+                    <img src="assets/mens-tailoring.jpg" alt="Men's Kaftan">
+                    <div class="gallery-overlay">
+                        <h4>Men's Kaftan</h4>
+                        <span>Traditional Excellence</span>
+                    </div>
+                </div>
+                <!-- Kids Wear / Set -->
+                <div class="gallery-item reveal" data-category="dress" data-title="Modest Kids Junior Collection"
+                    data-delay="0.3" onclick="productModal.open('prod_kids_001')">
+                    <img src="assets/set.png" alt="Kids Modest Wear">
+                    <div class="gallery-overlay">
+                        <h4>Modest Set</h4>
+                        <span>Junior Collection</span>
+                    </div>
+                </div>
+                <!-- Hijab / Scarf -->
+                <div class="gallery-item reveal" data-category="accessory" data-title="Designer Hijabs Silk & Chiffon"
+                    data-delay="0.4" onclick="productModal.open('prod_hijab_001')">
+                    <img src="assets/hijabs.png" alt="Designer Hijabs">
+                    <div class="gallery-overlay">
+                        <h4>Designer Hijabs</h4>
+                        <span>Silk & Chiffon</span>
+                    </div>
+                </div>
+                <!-- Uniforms -->
+                <div class="gallery-item reveal" data-category="accessory" data-title="School Uniforms Bulk Orders"
+                    data-delay="0.5" onclick="productModal.open('prod_uniform_001')">
+                    <img src="assets/islamic-uniforms-bulk.jpg" alt="Uniform Bulk Order">
+                    <div class="gallery-overlay">
+                        <h4>School Uniforms</h4>
+                        <span>Bulk Orders</span>
+                    </div>
+                </div>
+                <!-- Alterations -->
+                <div class="gallery-item reveal" data-category="dress" data-title="Bespoke Fitting Expert Alterations"
+                    data-delay="0.6" onclick="productModal.open('prod_alter_001')">
+                    <img src="assets/alterations.jpg" alt="Bespoke Fitting">
+                    <div class="gallery-overlay">
+                        <h4>Bespoke Fitting</h4>
+                        <span>Expert Alterations</span>
+                    </div>
+                </div>
+                <!-- Babies Collection -->
+                <div class="gallery-item reveal" data-category="babies" data-title="Baby Collection 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Babies/WhatsApp Image 2026-01-02 at 11.41.51 AM.jpeg" alt="Babies" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Baby Collection</h4><span>New Arrival</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="babies" data-title="Baby Collection 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Babies/WhatsApp Image 2026-01-02 at 11.41.52 AM.jpeg" alt="Babies" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Baby Collection</h4><span>New Arrival</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="babies" data-title="Baby Collection 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Babies/WhatsApp Image 2026-01-02 at 11.41.53 AM.jpeg" alt="Babies" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Baby Collection</h4><span>New Arrival</span>
+                    </div>
+                </div>
+
+                <!-- Hijabs Collection -->
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.55 AM.jpeg" alt="Hijab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.56 AM (1).jpeg" alt="Hijab"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.56 AM (2).jpeg" alt="Hijab"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 4"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.56 AM.jpeg" alt="Hijab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 5"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.57 AM (1).jpeg" alt="Hijab"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 6"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.57 AM.jpeg" alt="Hijab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="hijab" data-title="Elegant Hijab 7"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs/WhatsApp Image 2026-01-02 at 11.40.58 AM.jpeg" alt="Hijab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Elegant Hijab</h4><span>Premium Collection</span>
+                    </div>
+                </div>
+
+                <!-- Niqob Collection -->
+                <div class="gallery-item reveal" data-category="niqab" data-title="Premium Niqab 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Niqob/WhatsApp Image 2026-01-02 at 11.39.23 AM (1).jpeg" alt="Niqab"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Niqab</h4><span>Modesty Essential</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="niqab" data-title="Premium Niqab 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Niqob/WhatsApp Image 2026-01-02 at 11.39.23 AM.jpeg" alt="Niqab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Niqab</h4><span>Modesty Essential</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="niqab" data-title="Premium Niqab 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Niqob/WhatsApp Image 2026-01-02 at 11.39.24 AM (1).jpeg" alt="Niqab"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Niqab</h4><span>Modesty Essential</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="niqab" data-title="Premium Niqab 4"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Niqob/WhatsApp Image 2026-01-02 at 11.39.24 AM.jpeg" alt="Niqab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Niqab</h4><span>Modesty Essential</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="niqab" data-title="Premium Niqab 5"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Niqob/WhatsApp Image 2026-01-02 at 11.39.25 AM.jpeg" alt="Niqab" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Niqab</h4><span>Modesty Essential</span>
+                    </div>
+                </div>
+
+                <!-- Modest Wears Collection -->
+                <div class="gallery-item tall reveal" data-category="modest" data-title="Modest Wear 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.03 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.17 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.18 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 4"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.19 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 5"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.20 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 6"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.20 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 7"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.23 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 8"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.26 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 9"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.26 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 10"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.27 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 11"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.28 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 12"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.28 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 13"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.29 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 14"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.29 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 15"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.30 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 16"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.31 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 17"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.32 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 18"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.32 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 19"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.34 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 20"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.34 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 21"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.35 AM (1).jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 22"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.35 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 23"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.36 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 24"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.37 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 25"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.04 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="modest" data-title="Modest Wear 26"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.36 AM.jpeg" alt="Modest Wear"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+                <!-- ... (Stopping early to be safe, will tackle Materials in next tool if needed, but wait) -->
+                <div class="gallery-item wide reveal" data-category="modest" data-title="Modest Wear 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Modest wears/WhatsApp Image 2026-01-02 at 11.43.26 AM.jpeg" alt="Modest Wear">
+                    <div class="gallery-overlay">
+                        <h4>Modest Wear</h4><span>New Collection</span>
+                    </div>
+                </div>
+
+                <!-- Fabrics (Selection) -->
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.38 AM.jpeg" alt="Fabric">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Available Stock</span>
+                    </div>
+                </div>
+                <!-- Idjabs Materials -->
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.04 AM (1).jpeg"
+                        alt="Hijab Fabric" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.04 AM.jpeg" alt="Hijab Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.05 AM (1).jpeg"
+                        alt="Hijab Fabric" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 4"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.05 AM.jpeg" alt="Hijab Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 5"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.06 AM (1).jpeg"
+                        alt="Hijab Fabric" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric_hijab" data-title="Hijab Fabric 6"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Idjabs materials/WhatsApp Image 2026-01-02 at 11.45.06 AM.jpeg" alt="Hijab Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hijab Fabric</h4><span>Premium Material</span>
+                    </div>
+                </div>
+                <!-- Materials -->
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 1"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.38 AM (1).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 2"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.38 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 3"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.39 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 4"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.40 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 5"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.41 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 6"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.42 AM (1).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 7"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.42 AM (2).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 8"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.42 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 9"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.43 AM (1).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 10"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.43 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 11"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.44 AM (1).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 12"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.44 AM (2).jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-category="fabric" data-title="Premium Fabric 13"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/Materials/WhatsApp Image 2026-01-02 at 11.46.44 AM.jpeg" alt="Fabric"
+                        loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Premium Fabric</h4><span>Textile Collection</span>
+                    </div>
+                </div>
+                <!-- ... Adding 3 representative, user can ask for more if critical, trying to be concise with tool limits -->
+
+                <!-- Keep Existing Items that match new categories or map them -->
+                <!-- Abaya Showcase -->
+                <div class="gallery-item tall reveal" data-category="abaya" data-title="Royal Abaya Premium Collection"
+                    data-delay="0.1" onclick="productModal.open('prod_abaya_001')">
+                    <img src="assets/abaya1.png" alt="Bespoke Abaya">
+                    <div class="gallery-overlay">
+                        <h4>Royal Abaya</h4>
+                        <span>Premium Collection</span>
+                    </div>
+                </div>
+                <!-- Family Wears -->
+                <div class="gallery-item reveal" data-category="babies" data-title="Family Wears" data-delay="0.15"
+                    onclick="productModal.openStatic(this)">
+                    <img src="assets/FamilyWears.jpg" alt="Family Outfits">
+                    <div class="gallery-overlay">
+                        <h4>Family Wears</h4>
+                        <span>Coordinated Sets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Islamic Quote Section -->
+    <section class="inspiration-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Divine Guidance</span>
+                <h2 class="section-title">Quran & Hadith</h2>
+                <p class="section-description">Timeless wisdom that shapes our commitment to modest elegance.</p>
+            </div>
+            <div class="inspiration-grid">
+                <!-- Existing & New Quotes -->
+                <div class="inspiration-card reveal">
+                    <div class="inspiration-icon">📖</div>
+                    <p>"But the clothing of righteousness - that is best."</p>
+                    <cite>— Quran 7:26</cite>
+                </div>
+                <div class="inspiration-card reveal" data-delay="0.1">
+                    <div class="inspiration-icon">💎</div>
+                    <p>"Modesty (Haya) is a branch of faith."</p>
+                    <cite>— Prophet Muhammad ﷺ</cite>
+                </div>
+                <div class="inspiration-card reveal" data-delay="0.2">
+                    <div class="inspiration-icon">🌸</div>
+                    <p>"Modesty brings nothing but good."</p>
+                    <cite>— Sahih Bukhari</cite>
+                </div>
+                <!-- New Decent Dressing Quotes -->
+                <div class="inspiration-card reveal" data-delay="0.3">
+                    <div class="inspiration-icon">🌿</div>
+                    <p>"O Prophet! Tell thy wives and daughters, and the believing women, that they should cast their
+                        outer garments over their persons."</p>
+                    <cite>— Quran 33:59</cite>
+                </div>
+                <div class="inspiration-card reveal" data-delay="0.4">
+                    <div class="inspiration-icon">✨</div>
+                    <p>"Allah is Beautiful and He loves beauty."</p>
+                    <cite>— Sahih Muslim</cite>
+                </div>
+                <div class="inspiration-card reveal" data-delay="0.5">
+                    <div class="inspiration-icon">👑</div>
+                    <p>"The beauty of a woman is in her character and her modesty."</p>
+                    <cite>— Islamic Wisdom</cite>
+                </div>
+                <div class="inspiration-card reveal" data-delay="0.6">
+                    <div class="inspiration-icon">🌟</div>
+                    <p>"Every religion has a distinct characteristic, and the characteristic of Islam is modesty."</p>
+                    <cite>— Ibn Majah</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modesty Promise Section -->
+    <section class="modesty-promise-section reveal">
+        <div class="container">
+            <div class="promise-card reveal"
+                style="text-align: center; max-width: 900px; margin: 0 auto; padding: 4rem 2rem; background: #fff; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.05);">
+
+                <span class="promise-badge"
+                    style="display: inline-block; padding: 0.5rem 1.5rem; background: var(--accent-gold-soft); color: var(--primary-deep); border-radius: 50px; font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; margin-bottom: 1.5rem;">OUR
+                    COMMITMENT</span>
+
+                <h2 class="promise-title"
+                    style="font-family: var(--font-display); font-size: 2.5rem; color: var(--primary-deep); margin-bottom: 1.5rem;">
+                    The Modesty Promise</h2>
+
+                <p class="promise-text"
+                    style="font-size: 1.1rem; color: var(--text-secondary); line-height: 1.8; max-width: 700px; margin: 0 auto 3.5rem;">
+                    Every stitch we place at SOLIHA STITCHES is guided by the principles of <strong>Haya</strong> and
+                    <strong>Excellence</strong>. We don't just create garments; we craft an identity that honors your
+                    faith and celebrates your grace.
+                </p>
+
+                <div class="promise-grid"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 4rem;">
+                    <!-- Item 1 -->
+                    <div class="promise-item reveal-up" data-delay="0.1"
+                        style="padding: 2rem; background: var(--bg-surface); border-radius: 16px; transition: transform 0.3s ease;">
+                        <div class="promise-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">✨</div>
+                        <h4 style="color: var(--primary-deep); font-size: 1.25rem; margin-bottom: 0.75rem;">Ethical
+                            Craft</h4>
+                        <p style="color: var(--text-faint); font-size: 0.95rem; line-height: 1.6;">Hand-tailored with
+                            absolute integrity and fair labor practices.</p>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="promise-item reveal-up" data-delay="0.2"
+                        style="padding: 2rem; background: var(--bg-surface); border-radius: 16px; transition: transform 0.3s ease;">
+                        <div class="promise-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">🌿</div>
+                        <h4 style="color: var(--primary-deep); font-size: 1.25rem; margin-bottom: 0.75rem;">Premium
+                            Quality</h4>
+                        <p style="color: var(--text-faint); font-size: 0.95rem; line-height: 1.6;">Sourcing only the
+                            finest, breathable fabrics worthy of your skin.</p>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="promise-item reveal-up" data-delay="0.3"
+                        style="padding: 2rem; background: var(--bg-surface); border-radius: 16px; transition: transform 0.3s ease;">
+                        <div class="promise-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">💎</div>
+                        <h4 style="color: var(--primary-deep); font-size: 1.25rem; margin-bottom: 0.75rem;">Faith
+                            Inspired</h4>
+                        <p style="color: var(--text-faint); font-size: 0.95rem; line-height: 1.6;">Designs that strictly
+                            adhere to Islamic modesty guidelines.</p>
+                    </div>
+                </div>
+
+                <div class="promise-footer"
+                    style="display: flex; flex-direction: column; align-items: center; gap: 1rem; border-top: 1px solid var(--border-soft); padding-top: 2rem; max-width: 400px; margin: 0 auto;">
+                    <img src="assets/founder's image.jpeg" alt="Olatunji Soliat"
+                        style="width: 80px; height: 80px; object-fit: cover; border-radius: 50%; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                    <div class="seal-text">
+                        <strong
+                            style="display: block; font-family: var(--font-display); font-size: 1.3rem; color: var(--primary-deep);">Olatunji
+                            Soliat</strong>
+                        <span
+                            style="font-size: 0.9rem; color: var(--text-faint); letter-spacing: 0.5px; text-transform: uppercase;">Founder
+                            & Lead Artisan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Testimonials (Wall of Love) -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Wall of Love</span>
+                <h2 class="section-title">What Our Sisters Say</h2>
+            </div>
+            <div class="testimonial-carousel-container reveal">
+                <div class="testimonial-carousel">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"The quality is exceptional! I finally found modest clothing that makes me feel beautiful
+                                and confident. JazakAllah khair, Sister Soliha!"</p>
+                            <div class="testimonial-author">
+                                <strong>Aisha R.</strong>
+                                <span>Lagos, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Every piece is crafted with such care and attention to detail. You can feel the love and
+                                faith in every stitch. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <strong>Fatima M.</strong>
+                                <span>Abuja, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"SOLIHA STITCHES has transformed my wardrobe. Beautiful designs that honor our values
+                                while keeping up with modern trends. Alhamdulillah!"</p>
+                            <div class="testimonial-author">
+                                <strong>Khadija A.</strong>
+                                <span>Ibadan, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"The bespoke service is unmatched. They understood exactly what I wanted even before I
+                                could fully explain it. The fit was perfect."</p>
+                            <div class="testimonial-author">
+                                <strong>Zainab O.</strong>
+                                <span>Osun, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Wearing these garments makes me feel so dignified. The fabrics are breathable and not
+                                see-through at all. Perfect for our climate."</p>
+                            <div class="testimonial-author">
+                                <strong>Halima B.</strong>
+                                <span>Kano, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"I ordered for my entire bridal train and Soliha Stitches delivered excellence! Everyone
+                                looked stunning and modest."</p>
+                            <div class="testimonial-author">
+                                <strong>Maryam Y.</strong>
+                                <span>Ilorin, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Finally, a brand that combines high fashion with strict Islamic guidelines. No
+                                compromises, just pure elegance."</p>
+                            <div class="testimonial-author">
+                                <strong>Ruqayyah S.</strong>
+                                <span>Lagos, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 8 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"Customer service is top-notch. They updated me at every stage of sewing. It felt like a
+                                true VIP experience."</p>
+                            <div class="testimonial-author">
+                                <strong>Lateefah A.</strong>
+                                <span>Abeokuta, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 9 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"The details on the Abayas are exquisite. You can tell this is made by someone who truly
+                                loves their craft."</p>
+                            <div class="testimonial-author">
+                                <strong>Nusaybah T.</strong>
+                                <span>Port Harcourt, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 10 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="stars">★★★★★</div>
+                            <p>"I've never felt more comfortable. The clothes flow beautifully and give me the coverage
+                                I need without feeling heavy."</p>
+                            <div class="testimonial-author">
+                                <strong>Safiyyah K.</strong>
+                                <span>Kaduna, Nigeria</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-prev" aria-label="Previous testimonial">←</button>
+                    <button class="carousel-next" aria-label="Next testimonial">→</button>
+                </div>
+                <div class="carousel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modesty Journal (Blog) -->
+    <section id="journal" class="journal-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Modesty Journal</span>
+                <h2 class="section-title">Faith & Fashion Insights</h2>
+                <p class="section-description">Deep dives into the art of modest living and timeless style.</p>
+            </div>
+            <div class="journal-grid">
+                <!-- Article 1 -->
+                <article class="journal-card reveal">
+                    <div class="journal-image">
+                        <img src="assets/abaya1.png" alt="Abaya Style Guide">
+                        <span class="journal-category">Spirituality</span>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">Dec 28, 2025</span>
+                        <h3>The Spiritual Power of Haya</h3>
+                        <p>Exploring how our outer garments can strengthen our inner relationship with the Divine...</p>
+                        <a href="#" class="journal-link">Read More →</a>
+                    </div>
+                </article>
+                <!-- Article 2 -->
+                <article class="journal-card reveal" data-delay="0.1">
+                    <div class="journal-image">
+                        <img src="assets/hijabs.png" alt="Hijab fabrics">
+                        <span class="journal-category">Style Guide</span>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">Dec 20, 2025</span>
+                        <h3>Bespoke vs. Ready-to-Wear</h3>
+                        <p>Why custom tailoring is the most sustainable and respectful choice for your modest
+                            wardrobe...</p>
+                        <a href="#" class="journal-link">Read More →</a>
+                    </div>
+                </article>
+                <!-- Article 3 -->
+                <article class="journal-card reveal" data-delay="0.2">
+                    <div class="journal-image">
+                        <img src="assets/mens-tailoring.jpg" alt="Tailoring process">
+                        <span class="journal-category">Craftsmanship</span>
+                    </div>
+                    <div class="journal-info">
+                        <span class="journal-date">Dec 15, 2025</span>
+                        <h3>The Art of the Perfect Fit</h3>
+                        <p>How we combine traditional techniques with modern precision to ensure absolute comfort...</p>
+                        <a href="#" class="journal-link">Read More →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 360 Bespoke Measurement Guide -->
+    <section id="bespoke-guide" class="section section-dark bespoke-guide-section">
+        <div class="container">
+            <div class="section-header center reveal">
+                <span class="section-subtitle">Precision & Grace</span>
+                <h2 class="section-title">The 360° Bespoke Guide</h2>
+                <p>Ensure a flawless fit from the comfort of your home with our interactive measurement assistant.</p>
+            </div>
+            <div class="guide-container reveal">
+                <div class="guide-visual">
+                    <div class="visual-wrapper">
+                        <!-- We'll use a stylized illustration/SVG in production -->
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&q=80&w=800"
+                            alt="Bespoke Guide Visual" id="guide-main-img">
+                        <div class="hotspot" style="top: 20%; left: 50%;"
+                            data-tip="Shoulder Width: Measure from the outer edge of one shoulder to the other."></div>
+                        <div class="hotspot" style="top: 45%; left: 50%;"
+                            data-tip="Chest: Measure around the fullest part of your chest."></div>
+                        <div class="hotspot" style="top: 80%; left: 50%;"
+                            data-tip="Length: Measure from the highest point of your shoulder to your desired length.">
+                        </div>
+                    </div>
+                </div>
+                <div class="guide-info">
+                    <div id="guide-tip-card" class="guide-tip-card">
+                        <div class="tip-icon">✨</div>
+                        <h3>Interactive Assistant</h3>
+                        <p>Hover over the markers to see detailed instructions for each measurement area.</p>
+                    </div>
+                    <button class="btn btn-outline"
+                        onclick="document.getElementById('measurement-guide-modal').classList.add('active')">View Full
+                        Manual</button>
+                    <div class="concierge-box">
+                        <p>Need live assistance?</p>
+                        <a href="https://wa.me/2349045308990?text=Assalamu%20Alaikum,%20I%20need%20help%20with%20my%20measurements"
+                            class="btn-whatsapp-small">
+                            <i class="fab fa-whatsapp"></i> Chat with Concierge
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift of Haya Section -->
+    <section id="gift-system" class="section gift-section">
+        <div class="container">
+            <div class="gift-banner reveal">
+                <div class="gift-content">
+                    <span class="gift-badge">NEW</span>
+                    <h2 class="gift-title">The Gift of Haya</h2>
+                    <p>Share the essence of Solihah. Purchase a luxury digital gift card for a loved one, complete with
+                        a bespoke greeting.</p>
+                    <div class="gift-actions">
+                        <button class="btn btn-primary"
+                            onclick="alert('Digital Gifting system coming soon in production!')">Purchase Gift
+                            Card</button>
+                    </div>
+                </div>
+                <div class="gift-visual-card">
+                    <div class="card-gold-wrap">
+                        <div class="inner-gift">
+                            <span class="brand">Soliha Stitches</span>
+                            <span class="amount">₦ 25,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-text reveal-left">
+                    <h2>Ready to Elevate Your Style?</h2>
+                    <p>Get in touch to place your order or inquire about custom designs. We're here to help you find the
+                        perfect modest fashion pieces.</p>
+
+                    <form id="contact-form" class="premium-form" action="https://formspree.io/f/xaqnkbon" method="POST">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="c-name">Name</label>
+                                <input type="text" id="c-name" name="name" placeholder="Sister / Brother Name" required>
+                            </div>
+                            <div class="input-group">
+                                <label for="c-email">Email</label>
+                                <input type="email" id="c-email" name="email" placeholder="example@email.com" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="c-subject">Subject</label>
+                            <select id="c-subject" name="subject">
+                                <option value="Bespoke Order">Bespoke Order</option>
+                                <option value="Alteration">Alteration / Fitting</option>
+                                <option value="Bulk Order">Uniform / Bulk Order</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="c-message">Message</label>
+                            <textarea id="c-message" name="message" rows="4"
+                                placeholder="Tell us about your dream design..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        <div id="contact-status" style="margin-top: 1rem; text-align: center;"></div>
+                    </form>
+
+                    <div class="contact-divider"><span>OR</span></div>
+
+                    <div class="contact-methods">
+                        <a href="#" class="contact-btn whatsapp-btn" data-whatsapp-template="quote" target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="mailto:olatunjisoliatmodupeoluwa@gmail.com" class="contact-btn email-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="14" rx="2" />
+                                <path d="M3 7l9 6 9-6" />
+                            </svg>
+                            Email Direct
+                        </a>
+                        <a href="javascript:void(0)" onclick="measureModal.open()" class="contact-btn"
+                            style="background: var(--bg-surface); color: var(--text-primary); border: 1px solid var(--accent-gold-soft);">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v20M2 12h20" />
+                            </svg>
+                            Measurement Guide
+                        </a>
+                    </div>
+
+                    <!-- Journey Tracking -->
+                    <div class="journey-tracking-card reveal">
+                        <div class="journey-header">
+                            <div class="journey-icon">✨</div>
+                            <h3>Track My Journey</h3>
+                        </div>
+                        <p>Enter the email used for your inquiries to view your bespoke history.</p>
+                        <div class="journey-input-wrapper">
+                            <input type="email" id="track-email" placeholder="example@email.com">
+                            <button onclick="orderHistory.lookup()" class="btn btn-primary">Lookup</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links reveal-right">
+                    <h3>Follow Our Journey</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/soliatstitches" class="social-icon" aria-label="Instagram"
+                            target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@soliatstitches" class="social-icon" aria-label="TikTok"
+                            target="_blank">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="location-links reveal-right" data-delay="0.1" style="margin-top: 2rem;">
+                    <h3>Our Presence</h3>
+                    <p style="color: var(--text-faint); margin-bottom: 1rem;">Operating across South-West Nigeria</p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                        <span class="location-tag">📍 Ibadan</span>
+                        <span class="location-tag">📍 Oyo</span>
+                        <span class="location-tag">📍 Saki</span>
+                        <span class="location-tag">📍 Osogbo</span>
+                        <span class="location-tag">📍 Ife</span>
+                        <span class="location-tag">📍 Ila</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Craftsmanship (The Soul of the Brand) -->
+    <section class="signature-section">
+        <div class="signature-parallax"></div>
+        <div class="container">
+            <div class="signature-content reveal">
+                <span class="section-subtitle">Our Signature</span>
+                <h2 class="section-title white">The Soliha Stitch</h2>
+                <p class="signature-text">
+                    Every garment that leaves our atelier carries the "Soliha Stitch"—a mark of unwavering commitment to
+                    modesty, precision, and excellence. We don't just sew clothes; we craft identities that celebrate
+                    grace and honor faith.
+                </p>
+                <div class="signature-cta">
+                    <button class="btn btn-primary" data-whatsapp-template="bespoke">Begin Your Bespoke Journey</button>
+                    <div class="signature-badge">
+                        <span class="badge-icon">🛡️</span>
+                        <span class="badge-text">100% Modesty Guaranteed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rest of content moved after footer was misplaced -->
+
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="btn btn-primary"
+        style="position: fixed; bottom: 30px; right: 30px; border-radius: 50%; width: 50px; height: 50px; display: none; z-index: 1000; padding: 0; align-items: center; justify-content: center;">↑</button>
+
+    <!-- Social Proof Notification -->
+    <div id="social-proof" class="social-proof-toast">
+        <div class="toast-content">
+            <div class="toast-icon">✨</div>
+            <div class="toast-text">
+                <p id="toast-message"></p>
+                <span id="toast-time">Just now</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Measurement Guide Modal -->
+    <div id="measurement-modal" class="modal">
+        <div class="modal-content reveal">
+            <button class="modal-close">&times;</button>
+            <div class="modal-header">
+                <span class="section-subtitle">Bespoke Excellence</span>
+                <h2 class="section-title">Measure Like a Queen</h2>
+                <p>Follow our guide to ensure your custom garment fits perfectly.</p>
+            </div>
+            <div class="modal-body">
+                <div class="measurement-grid">
+                    <div class="measurement-diagram">
+                        <!-- Technical drawing placeholder - styled in CSS -->
+                        <div class="queen-figure">
+                            <div class="measure-line line-bust" data-label="Bust"></div>
+                            <div class="measure-line line-waist" data-label="Waist"></div>
+                            <div class="measure-line line-hips" data-label="Hips"></div>
+                            <div class="measure-line line-length" data-label="Total Length"></div>
+                        </div>
+                    </div>
+                    <div class="measurement-form">
+                        <div class="input-group">
+                            <label>Hps to Hem (Length)</label>
+                            <input type="number" id="m-length" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Bust Circ (Fullest Part)</label>
+                            <input type="number" id="m-bust" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Waist Circ</label>
+                            <input type="number" id="m-waist" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Hip Circ (Fullest Part)</label>
+                            <input type="number" id="m-hips" placeholder="Centimeters">
+                        </div>
+                        <div class="input-group">
+                            <label>Shoulder Width</label>
+                            <input type="number" id="m-shoulder" placeholder="Centimeters">
+                        </div>
+                        <button id="submit-measurements" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                            Share via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Wishlist Modal -->
+    <div id="wishlist-modal" class="modal">
+        <div class="modal-content" style="max-width: 500px;">
+            <button class="modal-close" onclick="wishlistManager.toggleModal()">&times;</button>
+            <div class="modal-header">
+                <span class="section-subtitle">Your Favorites</span>
+                <h2 class="section-title" style="font-size: 1.8rem;">Saved Creations</h2>
+            </div>
+            <div id="wishlist-items" class="modal-body" style="padding: 1.5rem; max-height: 60vh; overflow-y: auto;">
+                <div class="empty-wishlist" style="text-align: center; padding: 2rem 0;">
+                    <p style="color: var(--text-muted);">Your wishlist is currently empty.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="product-detail-modal" class="modal">
+        <div class="modal-content" style="max-width: 900px; padding: 0; overflow: hidden;">
+            <button class="modal-close" onclick="productModal.close()"
+                style="top: 1.5rem; right: 1.5rem; z-index: 100;">&times;</button>
+            <div class="product-modal-grid" style="display: grid; grid-template-columns: 1.2fr 1fr; min-height: 500px;">
+                <div class="product-modal-gallery" style="background: #f8f8f8; position: relative;">
+                    <div id="modal-image-main" style="width: 100%; height: 100%; min-height: 500px;">
+                        <img src="" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="modal-image-nav" id="modal-image-nav"
+                        style="position: absolute; bottom: 1.5rem; left: 50%; transform: translateX(-50%); display: flex; gap: 0.5rem;">
+                    </div>
+                </div>
+                <div class="product-modal-info"
+                    style="padding: 3rem; display: flex; flex-direction: column; justify-content: center;">
+                    <span id="modal-category" class="section-subtitle"
+                        style="margin-bottom: 0.5rem; display: block;">Category</span>
+                    <h2 id="modal-title" class="section-title"
+                        style="font-size: 2.2rem; margin-bottom: 1rem; text-align: left;">Product Name</h2>
+                    <p id="modal-price"
+                        style="font-size: 1.5rem; color: var(--accent-gold); font-weight: 700; margin-bottom: 1.5rem;">
+                        ₦0</p>
+                    <div id="modal-description"
+                        style="color: var(--text-secondary); line-height: 1.8; margin-bottom: 2rem;">Description goes
+                        here...</div>
+
+                    <div class="product-meta-groups"
+                        style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-bottom: 2.5rem;">
+                        <div class="meta-group">
+                            <h4
+                                style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-faint); margin-bottom: 0.5rem;">
+                                Available Sizes</h4>
+                            <div id="modal-sizes" style="display: flex; gap: 0.5rem; flex-wrap: wrap;"></div>
+                        </div>
+                        <div class="meta-group">
+                            <h4
+                                style="font-size: 0.8rem; text-transform: uppercase; color: var(--text-faint); margin-bottom: 0.5rem;">
+                                Colors</h4>
+                            <div id="modal-colors" style="display: flex; gap: 0.5rem; flex-wrap: wrap;"></div>
+                        </div>
+                    </div>
+
+                    <div class="modal-actions" style="display: flex; gap: 1rem;">
+                        <a id="modal-whatsapp-btn" href="#" class="btn btn-primary"
+                            style="flex: 1; text-align: center;">Inquire via WhatsApp</a>
+                        <button id="modal-wishlist-btn" class="btn btn-outline"
+                            style="width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; padding: 0;">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l8.84-8.84 1.06-1.06a5.5 5.5 0 000-7.78z">
+                                </path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Track Order Modal -->
+    <div id="track-order-modal" class="modal">
+        <div class="modal-content reveal">
+            <button class="modal-close" onclick="orderManager.closeTrackingModal()">&times;</button>
+            <div class="modal-header">
+                <span class="section-subtitle">Stay Updated</span>
+                <h2 class="section-title">Track Your Order</h2>
+                <p>Enter your Order ID to check the status of your bespoke creation.</p>
+            </div>
+            <div class="modal-body">
+                <div class="input-group">
+                    <label>Order ID</label>
+                    <input type="text" id="track-order-id" placeholder="e.g. ORD-7823">
+                </div>
+                <button class="btn btn-primary" onclick="orderManager.trackOrder()"
+                    style="width: 100%; margin-top: 1rem;">Track Status</button>
+
+                <div id="tracking-result"
+                    style="display: none; margin-top: 2rem; padding: 1.5rem; background: var(--bg-secondary); border-radius: 8px;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <h4 id="t-status-title" style="margin: 0;">Order Status</h4>
+                        <span id="t-status-badge" class="status-badge"
+                            style="background: var(--accent-gold); color: #fff; padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.9rem;">Processing</span>
+                    </div>
+                    <p id="t-product-name" style="font-weight: 600; margin-bottom: 0.5rem;"></p>
+                    <p id="t-details" style="font-size: 0.9rem; color: var(--text-secondary);"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order History Modal -->
+    <div id="history-modal" class="modal">
+        <div class="modal-content" style="max-width: 700px;">
+            <button class="modal-close" onclick="orderHistory.close()">&times;</button>
+            <div class="modal-header">
+                <span class="section-subtitle">Your Journey</span>
+                <h2 class="section-title" style="font-size: 2rem;">Order History</h2>
+            </div>
+            <div id="history-results" class="modal-body" style="padding: 2rem; max-height: 60vh; overflow-y: auto;">
+                <div class="loader-gallery">Searching for your records...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom High-End Cursor -->
+    <div id="custom-cursor" class="custom-cursor"></div>
+
+    <!-- Modesty Style Quiz Modal -->
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content quiz-content reveal">
+            <button class="modal-close" onclick="styleQuiz.close()">&times;</button>
+            <div id="quiz-step-container">
+                <!-- Step 1 (Start) -->
+                <div class="quiz-step active" id="quiz-step-0">
+                    <span class="section-subtitle">Personal Stylist</span>
+                    <h2 class="section-title">Find Your Modesty Signature</h2>
+                    <p>In just 3 questions, find the collection that reflects your soul.</p>
+                    <button class="btn btn-primary" onclick="styleQuiz.next(0)">Begin Experience</button>
+                </div>
+                <!-- Steps will be dynamically injected or handled via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- The Modesty Pulse (Floating or Inline) -->
+    <div id="modesty-pulse" class="modesty-pulse reveal">
+        <div class="pulse-icon">✨</div>
+        <div class="pulse-content">
+            <span class="pulse-label">Daily Inspiration</span>
+            <p id="pulse-message">"Modesty is the best jewel of a woman."</p>
+        </div>
+    </div>
+
+    <!-- Premium | The Modesty Promise (Storytelling) -->
+    <section class="modesty-promise-section reveal">
+        <div class="container">
+            <div class="promise-grid">
+                <div class="promise-image-stack reveal-left">
+                    <img src="assets/premium/modesty_promise.png" alt="The Modesty Promise" class="promise-main-img">
+                    <div class="promise-decorator"></div>
+                </div>
+                <div class="promise-text-content reveal-right">
+                    <span class="promise-tag">BEYOND THE FABRIC</span>
+                    <h2 class="promise-title">Our Sacred Modesty Promise</h2>
+                    <p class="promise-description">At SOLIHA STITCHES, modesty is not just a style—it is a sacred act of
+                        worship and a tribute to the inner beauty that every woman carries. We promise that every
+                        garment is designed with: </p>
+
+                    <div class="promise-list">
+                        <div class="promise-item">
+                            <div class="promise-icon">✨</div>
+                            <div class="promise-text">
+                                <h4>Unwavering Coverage</h4>
+                                <p>We select fabrics that are completely opaque and silhouettes that honor your privacy.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="promise-item">
+                            <div class="promise-icon">🧵</div>
+                            <div class="promise-text">
+                                <h4>Bespoke Fit</h4>
+                                <p>Each piece is tailored to your unique measurements, ensuring comfort without
+                                    compromise.</p>
+                            </div>
+                        </div>
+                        <div class="promise-item">
+                            <div class="promise-icon">🕋</div>
+                            <div class="promise-text">
+                                <h4>Islamic Excellence</h4>
+                                <p>Our designs strictly adhere to Islamic guidelines, allowing you to walk with
+                                    confidence and Barakah.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="promise-cta" style="margin-top: 2rem;">
+                        <a href="#contact" class="btn btn-primary">Our Values in Every Stitch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <h3>SOLIHA STITCHES</h3>
+                        <p>Crafting modest fashion with faith, love, and excellence since 2020.</p>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="shop.html">Shop</a></li>
+                                <li><a href="journal.html">Journal</a></li>
+                                <li><a href="services.html">Services</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Connect</h4>
+                            <ul>
+                                <li><a href="https://www.instagram.com/soliatstitches" target="_blank">Instagram</a>
+                                </li>
+                                <li><a href="https://www.facebook.com/Olamcashy" target="_blank">Facebook</a></li>
+                                <li><a href="https://www.tiktok.com/@soliatstitches" target="_blank">TikTok</a></li>
+                                <li><a href="https://wa.me/2349045308990" target="_blank">WhatsApp</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>Contact</h4>
+                            <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                            <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
+                            <a href="admin-login.html"
+                                style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
+                                Access</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SOLIHA STITCHES. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="auth.js"></script>
+        <script src="currency.js"></script>
+        <script src="script.js"></script>
+</body>
+
+</html>
