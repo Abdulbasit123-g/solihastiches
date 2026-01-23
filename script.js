@@ -884,7 +884,7 @@ async function logLead(orderData) {
     const leadPayload = {
         customer: orderData.customer || {
             name: "WhatsApp Lead",
-            email: `lead_${Date.now()}@solihastitches.com`,
+            email: `lead_${Date.now()}@gmail.com`,
             phone: "0000000000"
         },
         items: orderData.items || [],
@@ -2095,15 +2095,19 @@ const initParallax = () => {
     });
 
     // Reveal animations for all sections
-    gsap.utils.toArray(".reveal, .reveal-left, .reveal-right").forEach(el => {
+    const reveals = gsap.utils.toArray(".reveal, .reveal-left, .reveal-right");
+    if (reveals.length === 0) return;
+
+    reveals.forEach(el => {
         const x = el.classList.contains('reveal-left') ? -50 : (el.classList.contains('reveal-right') ? 50 : 0);
 
-        // Ensure initial state for GSAP if not already handled by CSS
+        // Hide element only if GSAP is ready to animate it in
         gsap.set(el, {
             opacity: 0,
             y: el.classList.contains('reveal') ? 40 : 0,
             x: x
         });
+
 
         gsap.to(el, {
             y: 0,

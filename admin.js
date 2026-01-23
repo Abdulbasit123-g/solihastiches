@@ -191,7 +191,7 @@ function shareOnWhatsApp(id, name, price) {
     // Generate Public Link
     // Assuming the site is hosted at root or similar. If local, this link won't work for others, 
     // but the user can use it to post.
-    const siteUrl = 'https://solihastitches.com'; // Replace with actual live URL if known, or use window.origin for now but that breaks if local.
+    const siteUrl = 'https://solihastiches.vercel.app'; // Replace with actual live URL if known, or use window.origin for now but that breaks if local.
     // Ideally user provides live URL. For now let's assume they want the link to work.
     // If they are local, they can only test. 
 
@@ -340,7 +340,7 @@ function renderBlogTable(posts) {
 }
 
 function sharePostOnWhatsApp(slug, title) {
-    const siteUrl = 'https://solihastitches.com'; // Adjust to real URL
+    const siteUrl = 'https://solihastiches.vercel.app'; // Adjust to real URL
     const postLink = `${siteUrl}/post.html?slug=${slug}`;
     const text = `Assalamu Alaikum! Read our latest story on the Modesty Journal: "${title}" ✨ \n\nRead here: ${postLink}`;
 
