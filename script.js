@@ -250,7 +250,7 @@ class ProductLoader {
         this.isServicesPage = !!document.querySelector('.collection-grid');
         this.filterBtns = document.querySelectorAll('.filter-btn');
         this.searchInput = document.getElementById('gallery-search');
-        this.baseUrl = window.location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api';
+        this.baseUrl = window.CONFIG ? window.CONFIG.API_URL : '/api';
 
         if (!this.container) return;
         this.init();
@@ -878,7 +878,7 @@ Could you please provide a quote for this?`;
 
 // ============= LEAD TRACKING =============
 async function logLead(orderData) {
-    const baseUrl = window.location.hostname === 'localhost' ? 'http://localhost:3000/api' : '/api';
+    const baseUrl = window.CONFIG?.API_URL || '/api';
 
     // Fallback/Default lead info
     const leadPayload = {
@@ -1546,33 +1546,77 @@ class OrderManager {
         }
     }
 
-    trackOrder() {
+    async trackOrder() {
         if (!this.inputId) return;
         const id = this.inputId.value.trim().toUpperCase();
         if (!id) return;
 
-        const order = this.orders.find(o => o.id === id);
         this.resultDiv.style.display = 'block';
+        this.resultDiv.innerHTML = '<p style="text-align: center; color: var(--accent-gold);">Searching our atelier records...</p>';
 
-        if (order) {
-            this.resultDiv.style.borderLeft = '4px solid var(--accent-gold)';
-            document.getElementById('t-status-title').innerText = 'Order Status';
-            document.getElementById('t-status-badge').innerText = order.status;
-            document.getElementById('t-status-badge').style.background = 'var(--accent-gold)';
-            document.getElementById('t-product-name').innerText = order.product;
-            document.getElementById('t-details').innerHTML = `
-                Category: ${order.category}<br>
-                Size: ${order.size} | Color: ${order.color}<br>
-                Date: ${new Date(order.date).toLocaleDateString()}
-            `;
-        } else {
-            this.resultDiv.style.borderLeft = '4px solid #dc3545';
-            document.getElementById('t-status-title').innerText = 'Order Not Found';
-            document.getElementById('t-status-badge').innerText = 'Error';
-            document.getElementById('t-status-badge').style.background = '#dc3545';
-            document.getElementById('t-product-name').innerText = 'Please check your ID';
-            document.getElementById('t-details').innerText = 'Ensure you copied it correctly from WhatsApp.';
+        try {
+            const res = await fetch(`${window.CONFIG?.API_URL || '/api'}/orders/${id}`);
+            const result = await res.json();
+
+            if (result.success) {
+                const order = result.data;
+                this.resultDiv.style.borderLeft = '4px solid var(--accent-gold)';
+                this.resultDiv.innerHTML = `
+                    <div class="tracking-item">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                            <h4 id="t-status-title">Order Status</h4>
+                            <span id="t-status-badge" class="badge" style="background: var(--accent-gold); color: var(--primary-deep); padding: 4px 12px; border-radius: 20px; font-weight: bold;">${order.status.toUpperCase()}</span>
+                        </div>
+                        <h5 id="t-product-name" style="color: var(--primary-deep); margin-bottom: 0.5rem;">Order #${order.orderNumber}</h5>
+                        <div id="t-details" style="font-size: 0.9rem; line-height: 1.6;">
+                            Customer: ${order.customer.name}<br>
+                            Items: ${order.items.map(i => i.productName).join(', ')}<br>
+                            Last Updated: ${new Date(order.updatedAt).toLocaleDateString()}
+                        </div>
+                        ${order.status === 'delivered' ? `
+                            <button class="btn btn-gold btn-sm" style="width: 100%; margin-top: 1rem;" onclick="orderHistory.showCertificate('${order.orderNumber}')">
+                                📜 View Certificate of Authenticity
+                            </button>
+                        ` : ''}
+                    </div>
+                `;
+            } else {
+                // fall back to local storage check for legacy/unsynced orders
+                const localOrder = this.orders.find(o => o.id === id);
+                if (localOrder) {
+                    this.renderLocalOrder(localOrder);
+                } else {
+                    this.resultDiv.style.borderLeft = '4px solid #dc3545';
+                    this.resultDiv.innerHTML = `
+                        <div style="text-align: center; padding: 1rem;">
+                            <h4 style="color: #dc3545;">Order Not Found</h4>
+                            <p style="font-size: 0.85rem; margin-top: 0.5rem;">Please check your ID or contact us on WhatsApp if the issue persists.</p>
+                        </div>
+                    `;
+                }
+            }
+        } catch (error) {
+            console.error('Tracking Error:', error);
+            this.resultDiv.innerHTML = '<p style="color: #dc3545;">Connection error. Please try again later.</p>';
         }
+    }
+
+    renderLocalOrder(order) {
+        this.resultDiv.style.borderLeft = '4px solid var(--accent-gold)';
+        this.resultDiv.innerHTML = `
+            <div class="tracking-item">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                    <h4>Order Status</h4>
+                    <span class="badge" style="background: var(--accent-gold); color: var(--primary-deep); padding: 4px 12px; border-radius: 20px; font-weight: bold;">${order.status.toUpperCase()}</span>
+                </div>
+                <h5 style="color: var(--primary-deep); margin-bottom: 0.5rem;">Order #${order.id}</h5>
+                <div style="font-size: 0.9rem; line-height: 1.6;">
+                    Product: ${order.product}<br>
+                    Size: ${order.size} | Color: ${order.color}<br>
+                    Date: ${new Date(order.date).toLocaleDateString()}
+                </div>
+            </div>
+        `;
     }
 
     openTrackingModal() {
@@ -1637,31 +1681,35 @@ class HayaAI {
         this.processQuery(query.toLowerCase());
     }
 
-    processQuery(query) {
+    async processQuery(query) {
         // Thinking state
         this.addMessage('Thinking...', 'bot');
         const botMsgs = document.querySelectorAll('.ai-message.bot');
         const lastBotMsg = botMsgs[botMsgs.length - 1];
 
-        setTimeout(() => {
-            let response = "That is a wonderful question. At Soliha Stitches, we believe style should always honor your values. Could you tell me more about the specific piece you're asking about?";
+        try {
+            const res = await fetch(`${window.CONFIG?.API_URL || '/api'}/ai/query`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ query })
+            });
 
-            // Fashion Advice Logic
-            if (query.includes('care') || query.includes('wash') || query.includes('clean')) {
-                response = "For our premium silks and chiffons, we recommend gentle hand-washing in cool water with a mild detergent. Always air-dry in the shade to preserve the gold embroidery and fabric integrity.";
-            } else if (query.includes('color') || query.includes('match') || query.includes('wear with')) {
-                response = "A timeless tip: Neutral tones like sand or cream pair beautifully with our deep emerald and navy pieces. For gold embroidery, consider subtle gold accessories to complete the royal look.";
-            } else if (query.includes('modest') || query.includes('haya') || query.includes('rules')) {
-                response = "Modesty is at the heart of Haya. Our garments are designed with generous drapes and opaque fabrics to ensure you feel dignified and comfortable in any setting.";
-            } else if (query.includes('size') || query.includes('fit') || query.includes('measure')) {
-                response = "Perfect fit is our promise. You can use our 360° Bespoke Guide located in the 'Bespoke' section to take your measurements, or message us for a private consultation.";
-            } else if (query.includes('price') || query.includes('cost')) {
-                response = "Our bespoke pieces are investments in quality. Prices range from ₦15,000 for accessories to ₦150,000+ for royal sets. You can see exact pricing on each product card.";
+            const result = await res.json();
+
+            if (result.success) {
+                lastBotMsg.innerText = result.data.reply;
+                if (result.data.products && result.data.products.length > 0) {
+                    this.renderResults(result.data.products);
+                }
+            } else {
+                lastBotMsg.innerText = "I'm having a bit of trouble connecting to my knowledge base. Please try again or message us on WhatsApp for immediate styling advice!";
             }
+        } catch (error) {
+            console.error('AI Fetch Error:', error);
+            lastBotMsg.innerText = "I'm sorry, I'm temporarily offline. Let's talk more once the connection is back!";
+        }
 
-            lastBotMsg.innerText = response;
-            this.chatWindow.scrollTop = this.chatWindow.scrollHeight;
-        }, 1000);
+        this.chatWindow.scrollTop = this.chatWindow.scrollHeight;
     }
 
     async handleSelection(value, label) {
@@ -2005,16 +2053,17 @@ class ApprenticeManager {
         const data = Object.fromEntries(formData.entries());
 
         try {
-            const res = await fetch('/api/apprenticeship', {
+            const res = await fetch('https://formspree.io/f/xaqnkbon', {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
                 body: JSON.stringify(data)
             });
 
-            const result = await res.json();
-
-            if (result.success) {
-                this.statusEl.innerText = result.message || 'Alhamdulillah! Application successful.';
+            if (res.ok) {
+                this.statusEl.innerText = 'Alhamdulillah! Application successful. We will contact you soon.';
                 this.statusEl.classList.add('success');
                 this.form.reset();
             } else {
@@ -2169,6 +2218,7 @@ document.addEventListener('DOMContentLoaded', () => {
     new SpiritualAssistant();
     new ApprenticeshipManager();
     new ProductLoader();
+    window.measureModal = new MeasurementModal();
 
     // Specific Navigation handling
     const menuToggle = document.querySelector('.menu-toggle');

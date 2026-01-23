@@ -1595,8 +1595,7 @@
                         <h3>Interactive Assistant</h3>
                         <p>Hover over the markers to see detailed instructions for each measurement area.</p>
                     </div>
-                    <button class="btn btn-outline"
-                        onclick="document.getElementById('measurement-guide-modal').classList.add('active')">View Full
+                    <button class="btn btn-outline" onclick="measureModal.open()">View Full
                         Manual</button>
                     <div class="concierge-box">
                         <p>Need live assistance?</p>
@@ -2069,7 +2068,7 @@
                         </div>
                         <div class="footer-column">
                             <h4>Contact</h4>
-                            <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                            <p style="font-size: 0.875rem; color: var(--text-faint);">0904 530 8990</p>
                             <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
                             <a href="admin-login.html"
                                 style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
@@ -2083,6 +2082,7 @@
             </div>
         </footer>
 
+        <script src="config.js"></script>
         <script src="auth.js"></script>
         <script src="currency.js"></script>
         <script src="script.js"></script>

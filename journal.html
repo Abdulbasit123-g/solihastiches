@@ -164,7 +164,7 @@
                     </div>
                     <div class="footer-column">
                         <h4>Contact</h4>
-                        <p style="font-size: 0.875rem; color: var(--text-faint);">09045308990</p>
+                        <p style="font-size: 0.875rem; color: var(--text-faint);">0904 530 8990</p>
                         <p style="font-size: 0.875rem; color: var(--text-faint);">South-West Nigeria</p>
                         <a href="admin-login.html"
                             style="font-size: 0.75rem; opacity: 0.5; margin-top: 1rem; display: block;">Portal
@@ -178,10 +178,13 @@
         </div>
     </footer>
 
+    <script src="config.js"></script>
     <script>
+        const API_URL = window.CONFIG?.API_URL || '/api';
+
         async function fetchPosts() {
             try {
-                const res = await fetch('/api/blog');
+                const res = await fetch(`${API_URL}/blog`);
                 const data = await res.json();
 
                 if (data.success) {
